@@ -2361,180 +2361,188 @@
 		<title>RAF 2026: resum</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128172531 +0000" stop="20261128180000 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261128172531 +0000" stop="20261128175850 +0000">
 		<title>DJ DE LLEIDA</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128180000 +0000" stop="20261128193609 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261128175850 +0000" stop="20261128175931 +0000">
 		<title>Hoquei en Joc: Vila Sana</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128193609 +0000" stop="20261128200609 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261128175931 +0000" stop="20261128184934 +0000">
+		<title>No title</title>
+		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
+	</programme>
+	<programme channel="Xarxa_LleidaTV.TV" start="20261128184934 +0000" stop="20261128193650 +0000">
+		<title>Hoquei en Joc: Vila Sana</title>
+		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
+	</programme>
+	<programme channel="Xarxa_LleidaTV.TV" start="20261128193650 +0000" stop="20261128200650 +0000">
 		<title>NEX cap de setmana</title>
 		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-34793baf017f4b9f_1793101886547" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128200609 +0000" stop="20261128210609 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261128200650 +0000" stop="20261128210651 +0000">
 		<title>Lleida Activa</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128210609 +0000" stop="20261128215308 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261128210651 +0000" stop="20261128215349 +0000">
 		<title>Premis Culturàlia 2026 - catifa vermella</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 		<category>CULTURE</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128215308 +0000" stop="20261128232218 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261128215349 +0000" stop="20261128232259 +0000">
 		<title>Premis Culturàlia 2026 - gala</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 		<category>CULTURE</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128232218 +0000" stop="20261129002014 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261128232259 +0000" stop="20261129002055 +0000">
 		<title>Misteris</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129002014 +0000" stop="20261129073414 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129002055 +0000" stop="20261129073455 +0000">
 		<title>Bonus Music</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 		<category>MUSIC</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129073414 +0000" stop="20261129074806 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129073455 +0000" stop="20261129074847 +0000">
 		<title>Sindicats</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129074806 +0000" stop="20261129090702 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129074847 +0000" stop="20261129090743 +0000">
 		<title>Missa de Montserrat</title>
 		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-69d0a28592244255_1793101900442" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129090702 +0000" stop="20261129113519 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129090743 +0000" stop="20261129113600 +0000">
 		<title>En joc. Futbol</title>
 		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-b374a1840d374985_1793101923080" />
 		<category>SPORTS</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129113519 +0000" stop="20261129114811 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129113600 +0000" stop="20261129114852 +0000">
 		<title>NEX Migdia - Especial Eleccions generals 29N</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129114811 +0000" stop="20261129124806 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129114852 +0000" stop="20261129124847 +0000">
 		<title>Lleida Activa</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129124806 +0000" stop="20261129171806 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129124847 +0000" stop="20261129171847 +0000">
 		<title>En joc. Diumenge</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/2b4904102fa54c5891d3fe5ee6354864/Images/0f7c48af1c57417584e4b2166ea5e482" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129171806 +0000" stop="20261129174833 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129171847 +0000" stop="20261129174915 +0000">
 		<title>Revolució</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129174833 +0000" stop="20261129181854 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129174915 +0000" stop="20261129181935 +0000">
 		<title>Deejay's de Lleida</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129181854 +0000" stop="20261129204900 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129181935 +0000" stop="20261129204941 +0000">
 		<title>29N: Eleccions Generals</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129204900 +0000" stop="20261129213400 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129204941 +0000" stop="20261129213441 +0000">
 		<title>Premis Culturàlia 2026 - catifa vermella</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 		<category>CULTURE</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129213400 +0000" stop="20261129230106 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129213441 +0000" stop="20261129230147 +0000">
 		<title>Premis Culturàlia 2026 - gala</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 		<category>CULTURE</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129230106 +0000" stop="20261130053950 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129230147 +0000" stop="20261130054031 +0000">
 		<title>Bonus Music</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 		<category>MUSIC</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130053950 +0000" stop="20261130073950 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130054031 +0000" stop="20261130074031 +0000">
 		<title>Notícies en xarxa - Matí</title>
 		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-477c576702fd4e56_1793101896118" />
 		<category>NEWS</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130073950 +0000" stop="20261130090950 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130074031 +0000" stop="20261130091031 +0000">
 		<title>Efecte Mosaic. Matí</title>
 		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-056710b6cd7d499a_1793101592854" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130090950 +0000" stop="20261130095633 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130091031 +0000" stop="20261130095714 +0000">
 		<title>Premis Culturàlia 2026 - catifa vermella</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 		<category>CULTURE</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130095633 +0000" stop="20261130112448 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130095714 +0000" stop="20261130112529 +0000">
 		<title>Premis Culturàlia 2026 - gala</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 		<category>CULTURE</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130112448 +0000" stop="20261130122113 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130112529 +0000" stop="20261130122154 +0000">
 		<title>Lleida Activa</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130122113 +0000" stop="20261130123950 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130122154 +0000" stop="20261130124031 +0000">
 		<title>DIS: Mireia Seró</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130123950 +0000" stop="20261130130950 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130124031 +0000" stop="20261130131031 +0000">
 		<title>Noticies Lleida ed. Migdia</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 		<category>NEWS</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130130950 +0000" stop="20261130141250 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130131031 +0000" stop="20261130141331 +0000">
 		<title>La porteria</title>
 		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-701bc533981e4cdb_1793101901859" />
 		<category>SPORTS</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130141250 +0000" stop="20261130144018 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130141331 +0000" stop="20261130144059 +0000">
 		<title>Aixeca i Pica</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/c20166334a5d450d86369321b46a1d3a/Images/f9c67c364bbb47cd82b3076a5f73215c" />
 		<category>SPORTS</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130144018 +0000" stop="20261130150950 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130144059 +0000" stop="20261130151031 +0000">
 		<title>Noticies Lleida ed. Migdia</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 		<category>NEWS</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130150950 +0000" stop="20261130163950 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130151031 +0000" stop="20261130164031 +0000">
 		<title>Efecte Mosaic. Tarda</title>
 		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-677f863376a7456e_1793101899851" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130163950 +0000" stop="20261130170950 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130164031 +0000" stop="20261130171031 +0000">
 		<title>Inauguració de la instal·lació de Nadal de l'IEI</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130170950 +0000" stop="20261130173950 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130171031 +0000" stop="20261130174031 +0000">
 		<title>Connecta Lleida Pirineus</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130173950 +0000" stop="20261130183950 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130174031 +0000" stop="20261130184031 +0000">
 		<title>180º</title>
 		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a4c0b3ca978444c4_1793101918965" />
 		<category>MUSIC</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130183950 +0000" stop="20261130190950 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130184031 +0000" stop="20261130191031 +0000">
 		<title>Inauguració de la instal·lació de Nadal de l'IEI</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130190950 +0000" stop="20261130195804 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130191031 +0000" stop="20261130195845 +0000">
 		<title>Noticies Lleida ed. Vespre</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 		<category>NEWS</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130195804 +0000" stop="20261130201604 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130195845 +0000" stop="20261130201645 +0000">
 		<title>DIS</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130201604 +0000" stop="20261130215004 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130201645 +0000" stop="20261130215045 +0000">
 		<title>+Lleida</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130215004 +0000" stop="20261130223510 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130215045 +0000" stop="20261130223551 +0000">
 		<title>Noticies Lleida ed. Vespre</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 		<category>NEWS</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130223510 +0000" stop="20261130225016 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130223551 +0000" stop="20261130225057 +0000">
 		<title>DIS</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
