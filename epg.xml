@@ -30,102 +30,6 @@
 	<channel id="RTVE_En_Play.TV">
 		<display-name>RTVE_En_Play.TV</display-name>
 	</channel>
-	<programme channel="RTVE_SomosCine.TV" start="20261127235000 +0000" stop="20261128012700 +0000">
-		<title>Documentales - Caleta palace. Revolución y tragedia en...</title>
-		<desc>Caleta palace. Revolución y tragedia en la ciudad. El asedio de Málaga atrajo la atención mundial: tras fracasar el golpe de estado, la llamada “ciudad del paraíso” se había convertido en “Málaga la roja”.</desc>
-		<icon src="https://img2.rtve.es/v/16438391/vertical/?h=400" />
-		<category>DOCUMENTARY</category>
-	</programme>
-	<programme channel="RTVE_SomosCine.TV" start="20261128012700 +0000" stop="20261128024700 +0000">
-		<title>Documentales - Bucarest, la memoria perdida</title>
-		<desc>La búsqueda personal que hace Albert (un periodista nacido en el exilio en 1962) por recuperar sus propias raíces, enmarcadas entre un doble exilio.</desc>
-		<icon src="https://img2.rtve.es/v/1533404/vertical/?h=400" />
-		<category>DOCUMENTARY</category>
-	</programme>
-	<programme channel="RTVE_SomosCine.TV" start="20261128024700 +0000" stop="20261128050000 +0000">
-		<title>Documentales - A cero.5</title>
-		<desc>Gonzalo Suárez Garayo quiere ser director de cine. En noviembre de 2006 su vida se para. Y comienza la historia de su largometraje. Gonzalo Suárez Garayo.</desc>
-		<icon src="https://img2.rtve.es/v/16450269/vertical/?h=400" />
-		<category>DOCUMENTARY</category>
-	</programme>
-	<programme channel="RTVE_SomosCine.TV" start="20261128050000 +0000" stop="20261128060200 +0000">
-		<title>Comedia - Tenéis que venir a verla</title>
-		<desc>Una noche de invierno en Madrid: Elena y Dani, una pareja de treintañeros, quedan a cenar con otra pareja de amigos de su edad, Susana y Guillermo. Francesco Carril,Itsaso Arana,Vito Sanz.</desc>
-		<icon src="https://img2.rtve.es/v/16123811/vertical/?h=400" />
-		<category>ENTERTAINMENT</category>
-	</programme>
-	<programme channel="RTVE_SomosCine.TV" start="20261128060200 +0000" stop="20261128072400 +0000">
-		<title>Comedia - Formentera Lady</title>
-		<desc>Samuel llegó a la Formentera hippie de los 70 y allí sigue. Vive sin luz y toca el banjo en un bar. Un día recibe la visita de su hija Anna y su nieto Ferran Rañé,Jordi Sánchez,José Sacristán,Juli Mira,Mireia Ros,Nora Navas,Nuria Mencía,Pepa Juan,Sandro Ballesteros.</desc>
-		<icon src="https://img2.rtve.es/v/5626833/vertical/?h=400" />
-		<category>ENTERTAINMENT</category>
-	</programme>
-	<programme channel="RTVE_SomosCine.TV" start="20261128072400 +0000" stop="20261128085500 +0000">
-		<title>Comedia - Que baje Dios y lo vea</title>
-		<desc>Un monasterio en quiebra cuya única oportunidad de salvación está en ganar la 'Champion Clerum', un torneo europeo de fútbol sólo para religiosos. Alain Hernández,Antonio Durán 'Morris',Chiqui Maya,El Langui,Guillermo Furiase,Heldir Delgado,Javier Losán,Joaquín Núñez,Joel Bosqued,Karra Elejalde,Macarena García,Paco Rueda,Paco Sagarzazu,Tito Valverde,Txema Blasco.</desc>
-		<icon src="https://img2.rtve.es/v/5802559/vertical/?h=400" />
-		<category>ENTERTAINMENT</category>
-	</programme>
-	<programme channel="RTVE_SomosCine.TV" start="20261128085500 +0000" stop="20261128103700 +0000">
-		<title>Comedia - La ternura</title>
-		<desc>La Reina Esmeralda odia a los hombres porque siempre han condicionado su vida y le han quitado la libertad, así que no está dispuesta a que sus hijas tengan el mismo destino que ella. Emma Suárez,Gonzalo de Castro,Alexandra Jiménez,Fernando Guallar,Anna Moliner,Carlos Cuevas.</desc>
-		<icon src="https://img2.rtve.es/v/16864328/vertical/?h=400" />
-		<category>ENTERTAINMENT</category>
-	</programme>
-	<programme channel="RTVE_SomosCine.TV" start="20261128103700 +0000" stop="20261128115900 +0000">
-		<title>Comedia - Formentera Lady</title>
-		<desc>Samuel llegó a la Formentera hippie de los 70 y allí sigue. Vive sin luz y toca el banjo en un bar. Un día recibe la visita de su hija Anna y su nieto Ferran Rañé,Jordi Sánchez,José Sacristán,Juli Mira,Mireia Ros,Nora Navas,Nuria Mencía,Pepa Juan,Sandro Ballesteros.</desc>
-		<icon src="https://img2.rtve.es/v/5626833/vertical/?h=400" />
-		<category>ENTERTAINMENT</category>
-	</programme>
-	<programme channel="RTVE_SomosCine.TV" start="20261128115900 +0000" stop="20261128133100 +0000">
-		<title>Comedia - Que baje Dios y lo vea</title>
-		<desc>Un monasterio en quiebra cuya única oportunidad de salvación está en ganar la 'Champion Clerum', un torneo europeo de fútbol sólo para religiosos. Alain Hernández,Antonio Durán 'Morris',Chiqui Maya,El Langui,Guillermo Furiase,Heldir Delgado,Javier Losán,Joaquín Núñez,Joel Bosqued,Karra Elejalde,Macarena García,Paco Rueda,Paco Sagarzazu,Tito Valverde,Txema Blasco.</desc>
-		<icon src="https://img2.rtve.es/v/5802559/vertical/?h=400" />
-		<category>ENTERTAINMENT</category>
-	</programme>
-	<programme channel="RTVE_SomosCine.TV" start="20261128133100 +0000" stop="20261128151200 +0000">
-		<title>Comedia - La ternura</title>
-		<desc>La Reina Esmeralda odia a los hombres porque siempre han condicionado su vida y le han quitado la libertad, así que no está dispuesta a que sus hijas tengan el mismo destino que ella. Emma Suárez,Gonzalo de Castro,Alexandra Jiménez,Fernando Guallar,Anna Moliner,Carlos Cuevas.</desc>
-		<icon src="https://img2.rtve.es/v/16864328/vertical/?h=400" />
-		<category>ENTERTAINMENT</category>
-	</programme>
-	<programme channel="RTVE_SomosCine.TV" start="20261128151200 +0000" stop="20261128161400 +0000">
-		<title>Comedia - Tenéis que venir a verla</title>
-		<desc>Una noche de invierno en Madrid: Elena y Dani, una pareja de treintañeros, quedan a cenar con otra pareja de amigos de su edad, Susana y Guillermo. Francesco Carril,Itsaso Arana,Vito Sanz.</desc>
-		<icon src="https://img2.rtve.es/v/16123811/vertical/?h=400" />
-		<category>ENTERTAINMENT</category>
-	</programme>
-	<programme channel="RTVE_SomosCine.TV" start="20261128161400 +0000" stop="20261128174600 +0000">
-		<title>Comedia - Que baje Dios y lo vea</title>
-		<desc>Un monasterio en quiebra cuya única oportunidad de salvación está en ganar la 'Champion Clerum', un torneo europeo de fútbol sólo para religiosos. Alain Hernández,Antonio Durán 'Morris',Chiqui Maya,El Langui,Guillermo Furiase,Heldir Delgado,Javier Losán,Joaquín Núñez,Joel Bosqued,Karra Elejalde,Macarena García,Paco Rueda,Paco Sagarzazu,Tito Valverde,Txema Blasco.</desc>
-		<icon src="https://img2.rtve.es/v/5802559/vertical/?h=400" />
-		<category>ENTERTAINMENT</category>
-	</programme>
-	<programme channel="RTVE_SomosCine.TV" start="20261128174600 +0000" stop="20261128192700 +0000">
-		<title>Comedia - La ternura</title>
-		<desc>La Reina Esmeralda odia a los hombres porque siempre han condicionado su vida y le han quitado la libertad, así que no está dispuesta a que sus hijas tengan el mismo destino que ella. Emma Suárez,Gonzalo de Castro,Alexandra Jiménez,Fernando Guallar,Anna Moliner,Carlos Cuevas.</desc>
-		<icon src="https://img2.rtve.es/v/16864328/vertical/?h=400" />
-		<category>ENTERTAINMENT</category>
-	</programme>
-	<programme channel="RTVE_SomosCine.TV" start="20261128192700 +0000" stop="20261128203000 +0000">
-		<title>Comedia - Tenéis que venir a verla</title>
-		<desc>Una noche de invierno en Madrid: Elena y Dani, una pareja de treintañeros, quedan a cenar con otra pareja de amigos de su edad, Susana y Guillermo. Francesco Carril,Itsaso Arana,Vito Sanz.</desc>
-		<icon src="https://img2.rtve.es/v/16123811/vertical/?h=400" />
-		<category>ENTERTAINMENT</category>
-	</programme>
-	<programme channel="RTVE_SomosCine.TV" start="20261128203000 +0000" stop="20261128215200 +0000">
-		<title>Comedia - Formentera Lady</title>
-		<desc>Samuel llegó a la Formentera hippie de los 70 y allí sigue. Vive sin luz y toca el banjo en un bar. Un día recibe la visita de su hija Anna y su nieto Ferran Rañé,Jordi Sánchez,José Sacristán,Juli Mira,Mireia Ros,Nora Navas,Nuria Mencía,Pepa Juan,Sandro Ballesteros.</desc>
-		<icon src="https://img2.rtve.es/v/5626833/vertical/?h=400" />
-		<category>ENTERTAINMENT</category>
-	</programme>
-	<programme channel="RTVE_SomosCine.TV" start="20261128215200 +0000" stop="20261128233300 +0000">
-		<title>Comedia - La ternura</title>
-		<desc>La Reina Esmeralda odia a los hombres porque siempre han condicionado su vida y le han quitado la libertad, así que no está dispuesta a que sus hijas tengan el mismo destino que ella. Emma Suárez,Gonzalo de Castro,Alexandra Jiménez,Fernando Guallar,Anna Moliner,Carlos Cuevas.</desc>
-		<icon src="https://img2.rtve.es/v/16864328/vertical/?h=400" />
-		<category>ENTERTAINMENT</category>
-	</programme>
 	<programme channel="RTVE_SomosCine.TV" start="20261128233300 +0000" stop="20261129003600 +0000">
 		<title>Comedia - Tenéis que venir a verla</title>
 		<desc>Una noche de invierno en Madrid: Elena y Dani, una pareja de treintañeros, quedan a cenar con otra pareja de amigos de su edad, Susana y Guillermo. Francesco Carril,Itsaso Arana,Vito Sanz.</desc>
@@ -279,210 +183,93 @@
 		<desc>España, julio de 1936. Por primera vez una película muestra la vida íntima de Franco, quien gobernaría España durante cuarenta años. Carlos Lucena,Eduardo McGregor,Francisco Casares,José Luis Pellicena,Juan Diego,Laura García Lorca,Manuel de Blas,Miguel Molina,Pedro Díez del Corral,Ramón Durán,Santiago Ramos,Saturno Cerra,Victoria Peña.</desc>
 		<icon src="https://img2.rtve.es/v/6516727/vertical/?h=400" />
 	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261127232300 +0000" stop="20261128001300 +0000">
-		<title>Cocina al punto Arroz negro calamares con majado de perejil</title>
-		<desc>Arroz negro con calamares con majado de perejil. En el programa de hoy, Peña y Tamara cocinan un arroz negro con calamares, unas yemas inyectadas rellenas y reciben la visita de la chef Begoña Fraire, con quien hacen su receta estrella: Lomo de corzo a la extremeña. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
-		<icon src="https://img2.rtve.es/v/5713189/vertical/?h=400" />
+	<programme channel="RTVE_SomosCine.TV" start="20261130235000 +0000" stop="20261201015300 +0000">
+		<title>Bélicas - Sinjar</title>
+		<desc>Narra las historias de tres mujeres separadas de sus seres más queridos. ¿Hasta dónde están dispuestas a llegar para recuperarlos? Álex Casanovas,Eman Eido,Franz Harram,Guim Puig,Halima Ilter,Hennan Bereket Qasso,Luisa Gavasa,Mouafaq Rushdie,Nora Navas.</desc>
+		<icon src="https://img2.rtve.es/v/16087312/vertical/?h=400" />
 	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128001300 +0000" stop="20261128004400 +0000">
-		<title>Torres en la cocina - Especial Juegos del Mediterráneo</title>
-		<desc>Sergio y Javier se desplazan hasta el teatro romano de Tarragona con motivo de los Juegos del Mediterráneo. Cocinan con Xavi Díaz una ensalada de pasta con romesco y un atún a la romana, con algunas referencias muy claras a ingredientes y procesos de la época de los antiguos romanos.</desc>
-		<icon src="https://img2.rtve.es/v/4644992/vertical/?h=400" />
+	<programme channel="RTVE_SomosCine.TV" start="20261201015300 +0000" stop="20261201050000 +0000">
+		<title>Bélicas - Unicorn wars</title>
+		<desc>El ejército osito adoctrina jóvenes reclutas para conducirlos a la guerra que han iniciado contra los unicornios porque creen que amenaza su seguridad Jaione Insausti,Jon Goiri,Ramón Barea.</desc>
+		<icon src="https://img2.rtve.es/v/16271092/vertical/?h=400" />
 	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128004400 +0000" stop="20261128011600 +0000">
-		<title>Torres en la cocina - Ñoquis con queso y salmonete al horno</title>
-		<desc>Hoy Javier y Sergio nos enseñan a preparar unos ñoquis caseros con una salsa con quesos. Y además unos salmonetes rellenos con salsa de verduras y encurtidos. Además cómo cocinar con papillote de col.</desc>
-		<icon src="https://img2.rtve.es/v/4653034/vertical/?h=400" />
+	<programme channel="RTVE_SomosCine.TV" start="20261201050000 +0000" stop="20261201062500 +0000">
+		<title>Comedia - Los aitas</title>
+		<desc>Un grupo de padres acompaña a sus hijas a un campeonato de gimnasia rítmica en Berlín, donde descubrirán una nueva forma de entender la paternidad. Quim Gutiérrez,Juan Diego Botto,Iñaki Ardanaz,Mikel Losada,Laura Weissmahr,Ramón Barea,Sofía Otero,Josean Bengoetxea,Teresa Hurtado de Ory.</desc>
+		<icon src="https://img2.rtve.es/v/17330008/vertical/?h=400" />
+		<category>ENTERTAINMENT</category>
 	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128011600 +0000" stop="20261128014700 +0000">
-		<title>Torres en la cocina - Croquetas arroz y bombas salsa huevo</title>
-		<desc>Croquetas de arroz y bombas con salsa de huevo. Javier y Sergio celebran el día internacional de no comprar nada y cocinarán con lo que tienen en su nevera. Hacen unas croquetas de arroz y queso típicas del sur de Italia y de segundo bombas de patata con morcilla y queso, acompañadas de una salsa de huevos fritos.</desc>
-		<icon src="https://img2.rtve.es/v/4874479/vertical/?h=400" />
+	<programme channel="RTVE_SomosCine.TV" start="20261201062500 +0000" stop="20261201075800 +0000">
+		<title>Comedia - Sevillanas de Brooklyn</title>
+		<desc>Ana es una estudiante que vive con su familia en una barriada de Sevilla y dedica su tiempo libre a impartir clases de sevillanas en inglés a niños. Adelfa Calvo,Andrea Haro,Asier Gago Tormes,Canco Rodríguez,Carolina Yuste,Estefanía de los Santos,José Ramón 'Serra',Manolo Solo,María Alfonsa Rosso,Neizan Fernández Birchwood,Sergio Momo.</desc>
+		<icon src="https://img2.rtve.es/v/6927009/vertical/?h=400" />
+		<category>ENTERTAINMENT</category>
 	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128014700 +0000" stop="20261128021900 +0000">
-		<title>Torres en la cocina - Tempura calçots y lubina donostiarra</title>
-		<desc>Tempura de calçots y lubina a la donostiarra. Hoy una tempura de calçots con una versión muy original de la salsa romesco. También una lubina a la donostiarra. Nos acompaña Manu Guix, director musical de la academia de Operación triunfo.</desc>
-		<icon src="https://img2.rtve.es/v/4530438/vertical/?h=400" />
+	<programme channel="RTVE_SomosCine.TV" start="20261201075800 +0000" stop="20261201091600 +0000">
+		<title>Comedia - Sentimental</title>
+		<desc>Hace más de quince años que Julio y Ana son pareja. Una pareja que ya no se mira ni se toca y que ha hecho de lo cotidiano un combate diario. Alberto San Juan,Belén Cuesta,Griselda Siciliani,Javier Cámara.</desc>
+		<icon src="https://img2.rtve.es/v/6663413/vertical/?h=400" />
+		<category>ENTERTAINMENT</category>
 	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128021900 +0000" stop="20261128025000 +0000">
-		<title>Torres en la cocina - Piquillo</title>
-		<desc>Los hermanos Torres preparan unos tradicionales pimientos del piquillo rellenos de brandada y unas delicadas cocochas de merluza con pil pil de pimientos.</desc>
-		<icon src="https://img2.rtve.es/v/3323318/vertical/?h=400" />
+	<programme channel="RTVE_SomosCine.TV" start="20261201091600 +0000" stop="20261201105500 +0000">
+		<title>Comedia - Miamor perdido</title>
+		<desc>Mario y Olivia se enamoran locamente. Un día, planteándose que toda relación se acaba, el gato de ambos desaparece, como el amor que los unía. Almar G Sato,Antonio Dechent,Antonio Resines,Dani Rovira,Daniel Pérez Prada,Javivi,Maite Sandoval,María Hinojosa,Mariona Terés,Michelle Jenner,Pablo Carbonell,Veki Velilla,Vito Sanz,Will Shephard.</desc>
+		<icon src="https://img2.rtve.es/v/6011959/vertical/?h=400" />
+		<category>ENTERTAINMENT</category>
 	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128025000 +0000" stop="20261128032200 +0000">
-		<title>Torres en la cocina - Ibericofusión</title>
-		<desc>Dos recetas con el cerdo ibérico fusionado con la cocina oriental: carpaccio de presa ibérica con salsa oriental y carrilleras ibéricas al estilo thai.</desc>
-		<icon src="https://img2.rtve.es/v/3553122/vertical/?h=400" />
+	<programme channel="RTVE_SomosCine.TV" start="20261201105500 +0000" stop="20261201122800 +0000">
+		<title>Comedia - Sevillanas de Brooklyn</title>
+		<desc>Ana es una estudiante que vive con su familia en una barriada de Sevilla y dedica su tiempo libre a impartir clases de sevillanas en inglés a niños. Adelfa Calvo,Andrea Haro,Asier Gago Tormes,Canco Rodríguez,Carolina Yuste,Estefanía de los Santos,José Ramón 'Serra',Manolo Solo,María Alfonsa Rosso,Neizan Fernández Birchwood,Sergio Momo.</desc>
+		<icon src="https://img2.rtve.es/v/6927009/vertical/?h=400" />
+		<category>ENTERTAINMENT</category>
 	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128032200 +0000" stop="20261128035100 +0000">
-		<title>A pedir de boca - Quesos de Baleares</title>
-		<desc>Quesos de Baleares.</desc>
-		<icon src="https://img2.rtve.es/v/653462/vertical/?h=400" />
+	<programme channel="RTVE_SomosCine.TV" start="20261201122800 +0000" stop="20261201134700 +0000">
+		<title>Comedia - Sentimental</title>
+		<desc>Hace más de quince años que Julio y Ana son pareja. Una pareja que ya no se mira ni se toca y que ha hecho de lo cotidiano un combate diario. Alberto San Juan,Belén Cuesta,Griselda Siciliani,Javier Cámara.</desc>
+		<icon src="https://img2.rtve.es/v/6663413/vertical/?h=400" />
+		<category>ENTERTAINMENT</category>
 	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128035100 +0000" stop="20261128041900 +0000">
-		<title>A pedir de boca - Jamón denominación de origen Teruel</title>
-		<desc>Jamón D. O. Teruel.</desc>
-		<icon src="https://img2.rtve.es/v/653471/vertical/?h=400" />
+	<programme channel="RTVE_SomosCine.TV" start="20261201134700 +0000" stop="20261201152500 +0000">
+		<title>Comedia - Miamor perdido</title>
+		<desc>Mario y Olivia se enamoran locamente. Un día, planteándose que toda relación se acaba, el gato de ambos desaparece, como el amor que los unía. Almar G Sato,Antonio Dechent,Antonio Resines,Dani Rovira,Daniel Pérez Prada,Javivi,Maite Sandoval,María Hinojosa,Mariona Terés,Michelle Jenner,Pablo Carbonell,Veki Velilla,Vito Sanz,Will Shephard.</desc>
+		<icon src="https://img2.rtve.es/v/6011959/vertical/?h=400" />
+		<category>ENTERTAINMENT</category>
 	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128041900 +0000" stop="20261128050000 +0000">
-		<title>A pedir de boca - El atún</title>
-		<desc>El atún.</desc>
-		<icon src="https://img2.rtve.es/v/656713/vertical/?h=400" />
+	<programme channel="RTVE_SomosCine.TV" start="20261201152500 +0000" stop="20261201165000 +0000">
+		<title>Comedia - Los aitas</title>
+		<desc>Un grupo de padres acompaña a sus hijas a un campeonato de gimnasia rítmica en Berlín, donde descubrirán una nueva forma de entender la paternidad. Quim Gutiérrez,Juan Diego Botto,Iñaki Ardanaz,Mikel Losada,Laura Weissmahr,Ramón Barea,Sofía Otero,Josean Bengoetxea,Teresa Hurtado de Ory.</desc>
+		<icon src="https://img2.rtve.es/v/17330008/vertical/?h=400" />
+		<category>ENTERTAINMENT</category>
 	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128050000 +0000" stop="20261128052800 +0000">
-		<title>El señor de los bosques - Valle del río Lillas</title>
-		<desc>En el Parque Natural de la Sierra Norte de Guadalajara, se encuentra el Valle del Río Lillas. Lo visitan la actriz Bárbara Goenaga y César Palacios.</desc>
-		<icon src="https://img2.rtve.es/v/6835605/vertical/?h=400" />
+	<programme channel="RTVE_SomosCine.TV" start="20261201165000 +0000" stop="20261201180800 +0000">
+		<title>Comedia - Sentimental</title>
+		<desc>Hace más de quince años que Julio y Ana son pareja. Una pareja que ya no se mira ni se toca y que ha hecho de lo cotidiano un combate diario. Alberto San Juan,Belén Cuesta,Griselda Siciliani,Javier Cámara.</desc>
+		<icon src="https://img2.rtve.es/v/6663413/vertical/?h=400" />
+		<category>ENTERTAINMENT</category>
 	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128052800 +0000" stop="20261128055700 +0000">
-		<title>El señor de los bosques - La Dehesa de la Acebeda</title>
-		<desc>En la Sierra de Guadarrama se encuentra la cordillera de Somosierra, donde podemos encontrar paisajes formidables como La Dehesa de la Acebeda.</desc>
-		<icon src="https://img2.rtve.es/v/6839949/vertical/?h=400" />
+	<programme channel="RTVE_SomosCine.TV" start="20261201180800 +0000" stop="20261201194700 +0000">
+		<title>Comedia - Miamor perdido</title>
+		<desc>Mario y Olivia se enamoran locamente. Un día, planteándose que toda relación se acaba, el gato de ambos desaparece, como el amor que los unía. Almar G Sato,Antonio Dechent,Antonio Resines,Dani Rovira,Daniel Pérez Prada,Javivi,Maite Sandoval,María Hinojosa,Mariona Terés,Michelle Jenner,Pablo Carbonell,Veki Velilla,Vito Sanz,Will Shephard.</desc>
+		<icon src="https://img2.rtve.es/v/6011959/vertical/?h=400" />
+		<category>ENTERTAINMENT</category>
 	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128055700 +0000" stop="20261128062500 +0000">
-		<title>El señor de los bosques - Peña de Cenicientos</title>
-		<desc>En la Sierra Oeste de Madrid se encuentra un paraje formado por grandes rocas de granito. Los bosques y cerros que culminan en la Peña de Cenicientos.</desc>
-		<icon src="https://img2.rtve.es/v/6843967/vertical/?h=400" />
+	<programme channel="RTVE_SomosCine.TV" start="20261201194700 +0000" stop="20261201211200 +0000">
+		<title>Comedia - Los aitas</title>
+		<desc>Un grupo de padres acompaña a sus hijas a un campeonato de gimnasia rítmica en Berlín, donde descubrirán una nueva forma de entender la paternidad. Quim Gutiérrez,Juan Diego Botto,Iñaki Ardanaz,Mikel Losada,Laura Weissmahr,Ramón Barea,Sofía Otero,Josean Bengoetxea,Teresa Hurtado de Ory.</desc>
+		<icon src="https://img2.rtve.es/v/17330008/vertical/?h=400" />
+		<category>ENTERTAINMENT</category>
 	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128062500 +0000" stop="20261128065400 +0000">
-		<title>El señor de los bosques - Valle de Pineta: Huesca</title>
-		<desc>En los Pirineos aragoneses se encuentra un pequeño y encantador valle conocido como el Valle de Pineta.</desc>
-		<icon src="https://img2.rtve.es/v/7050524/vertical/?h=400" />
+	<programme channel="RTVE_SomosCine.TV" start="20261201211200 +0000" stop="20261201224500 +0000">
+		<title>Comedia - Sevillanas de Brooklyn</title>
+		<desc>Ana es una estudiante que vive con su familia en una barriada de Sevilla y dedica su tiempo libre a impartir clases de sevillanas en inglés a niños. Adelfa Calvo,Andrea Haro,Asier Gago Tormes,Canco Rodríguez,Carolina Yuste,Estefanía de los Santos,José Ramón 'Serra',Manolo Solo,María Alfonsa Rosso,Neizan Fernández Birchwood,Sergio Momo.</desc>
+		<icon src="https://img2.rtve.es/v/6927009/vertical/?h=400" />
+		<category>ENTERTAINMENT</category>
 	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128065400 +0000" stop="20261128072300 +0000">
-		<title>El señor de los bosques - Bosque de los siete picos</title>
-		<desc>En la vertiente segoviana de la Sierra de Guadarrama se eleva un bosque maduro que forma parte de la zona montañosa conocida como Siete Picos.</desc>
-		<icon src="https://img2.rtve.es/v/15926116/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128072300 +0000" stop="20261128075100 +0000">
-		<title>El señor de los bosques - Cruzul-Agüeira, Lugo</title>
-		<desc>Cruzul-Agüeira. Lugo. En la provincia de Lugo se encuentra un bosque cercano al curso del río Navia: es la Zona de Especial Conservación conocida como Cruzul-Agüeira.</desc>
-		<icon src="https://img2.rtve.es/v/15937984/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128075100 +0000" stop="20261128084300 +0000">
-		<title>Cocina al punto con Peña y Tamara - Sobrasada</title>
-		<desc>Hoy, el chef Javier Peña se desplaza hasta Petra, en Mallorca, para ver la elaboración de la sobrasada. Además, Tamara y Peña sorprenderán al invitado, el chef Oscar Velasco del restaurante Santceloni, con estas dos recetas: Raviolis de Albahaca rellenos de ricotta y sobrasada con salsa de tomate. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
-		<icon src="https://img2.rtve.es/v/5663414/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128084300 +0000" stop="20261128093200 +0000">
-		<title>Cocina al punto con Peña y Tamara - La anguila</title>
-		<desc>En el programa de hoy Peña visita Catarroja, en Valencia. Allí conoce de cerca la tradicional pesca de la anguila que hace que tanto él como Tamara cocinen dos deliciosas recetas: All i Pebre y Anguila laqueada. Invitada: la actriz Lara Dibildos. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
-		<icon src="https://img2.rtve.es/v/5634717/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128093200 +0000" stop="20261128102300 +0000">
-		<title>Cocina al punto con Peña y Tamara - papaya</title>
-		<desc>Peña visita la isla de Tenerife para descubrir el cultivo de la papaya, una de las frutas más saludables según los expertos. También cocina junto a Tamara, Salmorejo de Papaya y Arancini de queso majorero con mojo verde. Invitado de hoy, el chef César Ruiz. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
-		<icon src="https://img2.rtve.es/v/5668129/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128102300 +0000" stop="20261128111400 +0000">
-		<title>Cocina al punto con Peña y Tamara - Ostras</title>
-		<desc>En el programa de hoy Peña visita Cambados, en Pontevedra, para ver de cerca el cultivo de la ostra. De la mano del chef Yayo Dagostera, descubrirá el sistema tradicional de cultivo que es la batea. También, el chef y Tamara sorprenderán a Yayo con dos deliciosas recetas: Ostras con crema de pepino. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
-		<icon src="https://img2.rtve.es/v/5641300/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128111400 +0000" stop="20261128120500 +0000">
-		<title>Cocina al punto con Peña y Tamara - Anchoa de Santoña</title>
-		<desc>En el programa de hoy, el chef Peña se traslada a Cantabria, concretamente a Santoña para ver de cerca el proceso de sus famosas anchoas. También Tamara y Peña cocinan: Endivias asadas con pimiento rojo asado y anchoas y Risotto de remolacha con queso galmesano. Invitado: Quico Taronjí. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
-		<icon src="https://img2.rtve.es/v/5646259/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128120500 +0000" stop="20261128123700 +0000">
-		<title>Torres en la cocina - Minipizzas berenjena y rollitos</title>
-		<desc>Minipizzas de berenjena y rollitos de primavera. Marc Parrot con Sergio y Javier cocinan un plato ideal para que los niños coman más verdura, minipizzas de berenjena asada con pollo, queso y verduras y unos rollitos de primavera.</desc>
-		<icon src="https://img2.rtve.es/v/4878386/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128123700 +0000" stop="20261128130800 +0000">
-		<title>Torres en la cocina - Mollete con huevo y rollos de canela</title>
-		<desc>Hoy Javier y Sergio preparan unos molletes de Antequera con entraña de ternera marinada y unos rollitos de canela, un postre con mucha historia.</desc>
-		<icon src="https://img2.rtve.es/v/4980047/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128130800 +0000" stop="20261128134000 +0000">
-		<title>Torres en la cocina - Recetas con color y con sabor</title>
-		<desc>Hoy un ceviche de mero con azahar y flores eléctricas. También cocinamos un postre espléndido, un bizcocho elaborado con frutos rojos. Como invitado uno de los máximos conocedores de las flores comestibles, Peter Knacke.</desc>
-		<icon src="https://img2.rtve.es/v/3613428/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128134000 +0000" stop="20261128141100 +0000">
-		<title>Torres en la cocina - 300 programas</title>
-		<desc>Recetas de lujo para una gran celebración como es la de nuestros 300 programas con los dos grandes mariscos de las grandes ocasiones Un ensalada tibia y una caldereta de auténtico lujo.</desc>
-		<icon src="https://img2.rtve.es/v/3849763/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128141100 +0000" stop="20261128144300 +0000">
-		<title>Torres en la cocina - Se acerca la Navidad</title>
-		<desc>Los Torres se proponen que estas navidades sean inolvidables con platos muy especiales. Hoy será una liebre Torres y unos polvorones de algarroba.</desc>
-		<icon src="https://img2.rtve.es/v/3417498/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128144300 +0000" stop="20261128151500 +0000">
-		<title>Torres en la cocina - Guiso de verdinas y brownie</title>
-		<desc>Hoy verdinas acompañadas de alcachofas, coles de bruselas y butifarra blanca. Para el postre, Sergio y Javier rinden homenaje a esos platos que han surgido por error, como el brownie que en lugar de nueces llevará castañas.</desc>
-		<icon src="https://img2.rtve.es/v/4847600/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128151500 +0000" stop="20261128154500 +0000">
-		<title>A pedir de boca - Vinos Montilla-Moriles</title>
-		<desc>Vinos Montilla-Moriles.</desc>
-		<icon src="https://img2.rtve.es/v/882030/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128154500 +0000" stop="20261128161500 +0000">
-		<title>A pedir de boca - Cerezas del Jerte, pimentón La Vera y miel</title>
-		<desc>Cerezas-Jerte, pimentón-Vera, miel. Cerezas del Jerte, Pimentón de la Vera y miel de Villuercas.</desc>
-		<icon src="https://img2.rtve.es/v/656962/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128161500 +0000" stop="20261128164400 +0000">
-		<title>A pedir de boca - Queso Roncal y vinos de Navarra</title>
-		<desc>Queso D. O. Roncal y vino tinto D. O. Navarra.</desc>
-		<icon src="https://img2.rtve.es/v/656963/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128164400 +0000" stop="20261128171400 +0000">
-		<title>A pedir de boca - Vinos DO Ribera del Guadiana</title>
-		<desc>Vinos DO. Ribera del Guadiana. Vinos D. O. Ribera del Guadiana.</desc>
-		<icon src="https://img2.rtve.es/v/660016/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128171400 +0000" stop="20261128174200 +0000">
-		<title>El señor de los bosques - Valle del río Lillas</title>
-		<desc>En el Parque Natural de la Sierra Norte de Guadalajara, se encuentra el Valle del Río Lillas. Lo visitan la actriz Bárbara Goenaga y César Palacios.</desc>
-		<icon src="https://img2.rtve.es/v/6835605/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128174200 +0000" stop="20261128181100 +0000">
-		<title>El señor de los bosques - La Dehesa de la Acebeda</title>
-		<desc>En la Sierra de Guadarrama se encuentra la cordillera de Somosierra, donde podemos encontrar paisajes formidables como La Dehesa de la Acebeda.</desc>
-		<icon src="https://img2.rtve.es/v/6839949/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128181100 +0000" stop="20261128183900 +0000">
-		<title>El señor de los bosques - Peña de Cenicientos</title>
-		<desc>En la Sierra Oeste de Madrid se encuentra un paraje formado por grandes rocas de granito. Los bosques y cerros que culminan en la Peña de Cenicientos.</desc>
-		<icon src="https://img2.rtve.es/v/6843967/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128183900 +0000" stop="20261128190800 +0000">
-		<title>El señor de los bosques - Valle de Pineta: Huesca</title>
-		<desc>En los Pirineos aragoneses se encuentra un pequeño y encantador valle conocido como el Valle de Pineta.</desc>
-		<icon src="https://img2.rtve.es/v/7050524/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128190800 +0000" stop="20261128193700 +0000">
-		<title>El señor de los bosques - Bosque de los siete picos</title>
-		<desc>En la vertiente segoviana de la Sierra de Guadarrama se eleva un bosque maduro que forma parte de la zona montañosa conocida como Siete Picos.</desc>
-		<icon src="https://img2.rtve.es/v/15926116/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128193700 +0000" stop="20261128200500 +0000">
-		<title>El señor de los bosques - Cruzul-Agüeira, Lugo</title>
-		<desc>Cruzul-Agüeira. Lugo. En la provincia de Lugo se encuentra un bosque cercano al curso del río Navia: es la Zona de Especial Conservación conocida como Cruzul-Agüeira.</desc>
-		<icon src="https://img2.rtve.es/v/15937984/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128200500 +0000" stop="20261128205700 +0000">
-		<title>Cocina al punto con Peña y Tamara - Sobrasada</title>
-		<desc>Hoy, el chef Javier Peña se desplaza hasta Petra, en Mallorca, para ver la elaboración de la sobrasada. Además, Tamara y Peña sorprenderán al invitado, el chef Oscar Velasco del restaurante Santceloni, con estas dos recetas: Raviolis de Albahaca rellenos de ricotta y sobrasada con salsa de tomate. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
-		<icon src="https://img2.rtve.es/v/5663414/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128205700 +0000" stop="20261128214600 +0000">
-		<title>Cocina al punto con Peña y Tamara - La anguila</title>
-		<desc>En el programa de hoy Peña visita Catarroja, en Valencia. Allí conoce de cerca la tradicional pesca de la anguila que hace que tanto él como Tamara cocinen dos deliciosas recetas: All i Pebre y Anguila laqueada. Invitada: la actriz Lara Dibildos. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
-		<icon src="https://img2.rtve.es/v/5634717/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128214600 +0000" stop="20261128223700 +0000">
-		<title>Cocina al punto con Peña y Tamara - papaya</title>
-		<desc>Peña visita la isla de Tenerife para descubrir el cultivo de la papaya, una de las frutas más saludables según los expertos. También cocina junto a Tamara, Salmorejo de Papaya y Arancini de queso majorero con mojo verde. Invitado de hoy, el chef César Ruiz. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
-		<icon src="https://img2.rtve.es/v/5668129/vertical/?h=400" />
-	</programme>
-	<programme channel="RTVE_Cocina.TV" start="20261128223700 +0000" stop="20261128232800 +0000">
-		<title>Cocina al punto con Peña y Tamara - Ostras</title>
-		<desc>En el programa de hoy Peña visita Cambados, en Pontevedra, para ver de cerca el cultivo de la ostra. De la mano del chef Yayo Dagostera, descubrirá el sistema tradicional de cultivo que es la batea. También, el chef y Tamara sorprenderán a Yayo con dos deliciosas recetas: Ostras con crema de pepino. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
-		<icon src="https://img2.rtve.es/v/5641300/vertical/?h=400" />
+	<programme channel="RTVE_SomosCine.TV" start="20261201224500 +0000" stop="20261202002400 +0000">
+		<title>Comedia - Miamor perdido</title>
+		<desc>Mario y Olivia se enamoran locamente. Un día, planteándose que toda relación se acaba, el gato de ambos desaparece, como el amor que los unía. Almar G Sato,Antonio Dechent,Antonio Resines,Dani Rovira,Daniel Pérez Prada,Javivi,Maite Sandoval,María Hinojosa,Mariona Terés,Michelle Jenner,Pablo Carbonell,Veki Velilla,Vito Sanz,Will Shephard.</desc>
+		<icon src="https://img2.rtve.es/v/6011959/vertical/?h=400" />
+		<category>ENTERTAINMENT</category>
 	</programme>
 	<programme channel="RTVE_Cocina.TV" start="20261128232800 +0000" stop="20261129001900 +0000">
 		<title>Cocina al punto con Peña y Tamara - Anchoa de Santoña</title>
@@ -900,99 +687,211 @@
 		<desc>Los espárragos de Tudela de Duero. Javier Peña visita hoy Tudela de Duero, en Valladolid. Allí conocerá de cerca el cultivo del espárrago blanco con los que elaborará la receta de hoy. Tamara y Peña nos deleitarán con unos espárragos a la plancha con holandesa y cecina y un Carpaccio de espárragos. Invitado: el chef Diego Guerrero. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
 		<icon src="https://img2.rtve.es/v/5623907/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128000000 +0000" stop="20261128003000 +0000">
-		<title>SE FA SABER</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/SE-FA-SABER--CARRUSSEL-LAXARXA-1064x609px_1771414774562" />
+	<programme channel="RTVE_Cocina.TV" start="20261130231400 +0000" stop="20261201000500 +0000">
+		<title>Cocina al punto con Peña y Tamara - Atún de Orza</title>
+		<desc>Hoy, en Cocina al Punto, Peña y Tamara reciben la visita de la cantante Soraya Arnelas y cocinan tres apetecibles recetas: Atún de Orza, Milhojas de Pencas de Acelgas y Nido de huevo y puerro. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
+		<icon src="https://img2.rtve.es/v/5704309/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128003000 +0000" stop="20261128013000 +0000">
-		<title>ALEGO 50: CAPÍTOL 3</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/b98fe654fe94466e80ac5902566ac4b9/Images/0e84c21407b841e9b8ab7f32149b635c" />
+	<programme channel="RTVE_Cocina.TV" start="20261201000500 +0000" stop="20261201005600 +0000">
+		<title>Cocina al punto con Peña y tamara - Soldaditos de Pavía</title>
+		<desc>En esta nueva entrega del programa, recibimos al cantante Manu Tenorio que cocina junto al chef y Tamara uno de sus platos de la infancia: Berza jerezana. También en el programa se muestra cómo hacer Soldaditos de Pavía y Piruletas de chocolate. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
+		<icon src="https://img2.rtve.es/v/5696034/vertical/?h=400" />
+	</programme>
+	<programme channel="RTVE_Cocina.TV" start="20261201005600 +0000" stop="20261201014700 +0000">
+		<title>Cocina al punto con Peña y Tamara - Remolacha y pochas</title>
+		<desc>Hoy Peña visita Buñuel, en Navarra, para descubrir algunos de los productos de su popular huerta. También el chef y Tamara cocinan: Pochas con callos de bacalao y Sopa borch con albóndigas de cerdo. Invitado: el chef Daniel Ochoa. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
+		<icon src="https://img2.rtve.es/v/5656752/vertical/?h=400" />
+	</programme>
+	<programme channel="RTVE_Cocina.TV" start="20261201014700 +0000" stop="20261201021900 +0000">
+		<title>Torres en la cocina - Homenaje a Galicia</title>
+		<desc>Hoy un homenaje a la cocina gallega con un toque Torres: empanada con zamburiñas y un lacón en el que los berros sustituirán a los grelos.</desc>
+		<icon src="https://img2.rtve.es/v/3461929/vertical/?h=400" />
+	</programme>
+	<programme channel="RTVE_Cocina.TV" start="20261201021900 +0000" stop="20261201025100 +0000">
+		<title>Torres en la cocina - Cocina de viajes: México</title>
+		<desc>Hoy los hermanos Torres hacen un homenaje a México con dos recetas espectaculares: mole poblano con pollo y arroz rojo y tamales con crema de frigoles.</desc>
+		<icon src="https://img2.rtve.es/v/3463325/vertical/?h=400" />
+	</programme>
+	<programme channel="RTVE_Cocina.TV" start="20261201025100 +0000" stop="20261201032300 +0000">
+		<title>Torres en la cocina - Terrinas</title>
+		<desc>Hoy los Torres vienen rompiendo moldes con dos terrinas: una de calabacín, puerro y otras verduras con salmón marinado y otra de conejo con frutos secos.</desc>
+		<icon src="https://img2.rtve.es/v/3510523/vertical/?h=400" />
+	</programme>
+	<programme channel="RTVE_Cocina.TV" start="20261201032300 +0000" stop="20261201035500 +0000">
+		<title>Torres en la cocina - Homenaje a Francia</title>
+		<desc>Para homenajear a la rica gastronomía de nuestro país vecino, los hermanos Torres enseñan a cocinar en casa una sopa bullabesa y una exquisita tarta Tatin.</desc>
+		<icon src="https://img2.rtve.es/v/3382733/vertical/?h=400" />
+	</programme>
+	<programme channel="RTVE_Cocina.TV" start="20261201035500 +0000" stop="20261201042600 +0000">
+		<title>Torres en la cocina - Cocinar con críticos</title>
+		<desc>Cocinar con críticos.</desc>
+		<icon src="https://img2.rtve.es/v/3519423/vertical/?h=400" />
+	</programme>
+	<programme channel="RTVE_Cocina.TV" start="20261201042600 +0000" stop="20261201050000 +0000">
+		<title>T en la cocina - Arroz de temporada. Higos con manjar blanco</title>
+		<desc>Hoy un arroz con todo tipo de verduras y hortalizas de temporada y con caldo de champiñones, coronado con una mayonesa hecha con su propio caldo. También un postre con aires medievales hecho con higos. El toque medieval se lo dará el manjar blanco, una salsa a base de avellanas.</desc>
+		<icon src="https://img2.rtve.es/v/4721574/vertical/?h=400" />
 		<category>SERIES</category>
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128013000 +0000" stop="20261128040000 +0000">
-		<title>ACTE CENTRAL DELS 50è ANIVERSARI DE L'HUTVC</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/b98fe654fe94466e80ac5902566ac4b9/Images/0e84c21407b841e9b8ab7f32149b635c" />
+	<programme channel="RTVE_Cocina.TV" start="20261201050000 +0000" stop="20261201052900 +0000">
+		<title>El señor de los bosques - Joaquín Araújo</title>
+		<desc>El micólogo nos descubre los secretos del bosque; sus setas, los frutos y su vegetación.</desc>
+		<icon src="https://img2.rtve.es/v/4361478/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128040000 +0000" stop="20261128043000 +0000">
-		<title>LA CADIRA</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/b98fe654fe94466e80ac5902566ac4b9/Images/0e84c21407b841e9b8ab7f32149b635c" />
+	<programme channel="RTVE_Cocina.TV" start="20261201052900 +0000" stop="20261201055900 +0000">
+		<title>El señor de los bosques - Sergio Peris-Mencheta</title>
+		<desc>Esta semana nos acompaña Sergio Peris-Mencheta, actor y director de teatro, en un recorrido por El Castañar de El Tiemblo en Ávila, lugar con ejemplares únicos y paraje extremadamente bello en otoño. Veremos Castañas, setas y curiosamente, Azafrán.</desc>
+		<icon src="https://img2.rtve.es/v/4377023/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128043000 +0000" stop="20261128050000 +0000">
-		<title>SE FA SABER</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/SE-FA-SABER--CARRUSSEL-LAXARXA-1064x609px_1771414774562" />
+	<programme channel="RTVE_Cocina.TV" start="20261201055900 +0000" stop="20261201062800 +0000">
+		<title>El señor de los bosques - Edu Soto</title>
+		<desc>Hoy nos acompaña Edu Soto, uno de los cómicos más reconocidos de nuestro país, hasta Rascafría, en el valle del Lozoya, a 1. 100 metros de altitud.</desc>
+		<icon src="https://img2.rtve.es/v/4390081/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128050000 +0000" stop="20261128053000 +0000">
-		<title>LA FINESTRA</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/La-Finestra---CARRUSSEL-LAXARXA-1064x609px-LEONOR_1771414958825" />
+	<programme channel="RTVE_Cocina.TV" start="20261201062800 +0000" stop="20261201065800 +0000">
+		<title>El señor de los bosques - Jorge Blass</title>
+		<desc>A 2. 000 metros de altura se encuentra la Laguna Negra, en Soria, un paisaje monumental de tupidos pinares salpicados de hayas y circos glaciares.</desc>
+		<icon src="https://img2.rtve.es/v/4396764/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128053000 +0000" stop="20261128060000 +0000">
-		<title>LA FINESTRA</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/La-Finestra---CARRUSSEL-LAXARXA-1064x609px-LEONOR_1771414958825" />
+	<programme channel="RTVE_Cocina.TV" start="20261201065800 +0000" stop="20261201072700 +0000">
+		<title>El señor de los bosques - Ouka Leele</title>
+		<desc>Ouka Leele, la fotógrafa española por antonomasia, visitará esta semana el Arroyo del Sestil del Maíllo, en la localidad madrileña de Canencia.</desc>
+		<icon src="https://img2.rtve.es/v/4407739/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128060000 +0000" stop="20261128063000 +0000">
-		<title>L'EBRE NOTÍCIES</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/L-Ebre-NotÃ­cies---CARRUSSEL-LAXARXA-1064x609px-LEONOR_1771414687828" />
-		<category>NEWS</category>
+	<programme channel="RTVE_Cocina.TV" start="20261201072700 +0000" stop="20261201075700 +0000">
+		<title>El señor de los bosques - Esther Arroyo</title>
+		<desc>La Sierra de las Nieves, en la provincia de Málaga, será hoy el escenario al que se subirá Esther Arroyo, Miss España 1990.</desc>
+		<icon src="https://img2.rtve.es/v/4420458/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128063000 +0000" stop="20261128073000 +0000">
-		<title>ALEGO 50: CAPÍTOL 3</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/b98fe654fe94466e80ac5902566ac4b9/Images/0e84c21407b841e9b8ab7f32149b635c" />
-		<category>SERIES</category>
+	<programme channel="RTVE_Cocina.TV" start="20261201075700 +0000" stop="20261201084600 +0000">
+		<title>Cocina al punto con Peña y Tamara - Caballa de Isla Cristina</title>
+		<desc>La caballa de Isla Cristina. Hoy, el chef Peña visita Isla Cristina, en Huelva, donde se adentra en una conservera para ver cómo es el proceso que sigue la caballa. Por otro lado, Peña y Tamara cocinan Escabeche de caballa fresca y verduritas y Tartitas de coco, almendra y arándanos. Invitado: el periodista gastronómico Mike. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
+		<icon src="https://img2.rtve.es/v/5628768/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128073000 +0000" stop="20261128084500 +0000">
-		<title>PRESENTACIÓ CB CANTAIRES TEMPORADA 2026-2027</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/b98fe654fe94466e80ac5902566ac4b9/Images/0e84c21407b841e9b8ab7f32149b635c" />
-		<category>SERIES</category>
+	<programme channel="RTVE_Cocina.TV" start="20261201084600 +0000" stop="20261201093800 +0000">
+		<title>Cocina al punto con Peña y Tamara - Buñuelos de manitas</title>
+		<desc>Buñuelos de manitas de cordero. Hoy, en Cocina al Punto, Peña y Tamara reciben a la chef Cristina Figueira que cocina con ellos su plato estrella: Arroz con galeras y nísperos. Además, elaboran dos exquisitas recetas: Buñuelos de manitas de cordero y Mini tartaletas de pasta brick. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
+		<icon src="https://img2.rtve.es/v/5711020/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128084500 +0000" stop="20261128090000 +0000">
-		<title>CONNEXIONS</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/b98fe654fe94466e80ac5902566ac4b9/Images/0e84c21407b841e9b8ab7f32149b635c" />
+	<programme channel="RTVE_Cocina.TV" start="20261201093800 +0000" stop="20261201102700 +0000">
+		<title>Cocina al punto con Peña y Tamara - El tomate del huerto</title>
+		<desc>Hoy Peña viaja hasta la provincia de Ávila para visitar la Huerta de Pepa Muñoz, chef del Qüenco de Pepa. Tamara y Peña cocinan: Tomate seco con muselina de espárragos y Puntaletes con calamares y pesto. Invitada: la directora de cine Icíar Bollaín. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
+		<icon src="https://img2.rtve.es/v/5661112/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128090000 +0000" stop="20261128093000 +0000">
-		<title>SE FA SABER</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/SE-FA-SABER--CARRUSSEL-LAXARXA-1064x609px_1771414774562" />
+	<programme channel="RTVE_Cocina.TV" start="20261201102700 +0000" stop="20261201111700 +0000">
+		<title>Cocina al punto con Peña y Tamara - Mojama de Isla Cristina</title>
+		<desc>La mojama de Isla Cristina. Hoy Peña se desplaza hasta Isla Cristina, en Huelva, para descubrir cómo se hace la famosa mojama de atún. Además, Javier Peña y Tamara cocinan dos recetas muy apetecibles: Coca trampo con mojama y Panna cotta de yogurt con frutos rojos. Invitada: la chef Rebeca Hernández. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
+		<icon src="https://img2.rtve.es/v/5633111/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128093000 +0000" stop="20261128120000 +0000">
-		<title>ACTE CENTRAL DELS 50è ANIVERSARI DE L'HUTVC</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/b98fe654fe94466e80ac5902566ac4b9/Images/0e84c21407b841e9b8ab7f32149b635c" />
+	<programme channel="RTVE_Cocina.TV" start="20261201111700 +0000" stop="20261201120700 +0000">
+		<title>Cocina al punto con Peña y Tamara - Plátano de Canarias</title>
+		<desc>En el programa de hoy, Javier Peña visita la Orotava, en Tenerife, para conocer de cerca todos los secretos del plátano canario. También, Tamara y Peña sorprenderán a la invitada, la modelo Marisa Jara, con: Garbanzos verdes con boletus y huevo poché y Plátano de Canarias glaseado con helado. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
+		<icon src="https://img2.rtve.es/v/5665699/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128120000 +0000" stop="20261128123000 +0000">
-		<title>SE FA SABER</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/SE-FA-SABER--CARRUSSEL-LAXARXA-1064x609px_1771414774562" />
+	<programme channel="RTVE_Cocina.TV" start="20261201120700 +0000" stop="20261201123900 +0000">
+		<title>Torres en la cocina - Cocina de recuerdos</title>
+		<desc>Hoy Javier y Sergio traen dos recetas muy tradicionales pero con su toque Torres, unas empanadillas caseras de emperador y un pollo en pepitoria.</desc>
+		<icon src="https://img2.rtve.es/v/3513439/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128123000 +0000" stop="20261128130000 +0000">
-		<title>TORNA-LA A TOCAR, SAM</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-1a36176566fe4405_1793101594097" />
+	<programme channel="RTVE_Cocina.TV" start="20261201123900 +0000" stop="20261201131100 +0000">
+		<title>Torres en la cocina - Arroz en pimiento y huevos tontos</title>
+		<desc>Hoy Alex O'Dogherty, será el invitado que ayudará a Javier y Sergio con un arroz cocinado dentro de un pimiento al horno. De segundo unos huevos tontos, un plato muy típico de Aragón.</desc>
+		<icon src="https://img2.rtve.es/v/4660978/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128130000 +0000" stop="20261128140000 +0000">
-		<title>ALEGO 50: CAPÍTOL 3</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/b98fe654fe94466e80ac5902566ac4b9/Images/0e84c21407b841e9b8ab7f32149b635c" />
-		<category>SERIES</category>
+	<programme channel="RTVE_Cocina.TV" start="20261201131100 +0000" stop="20261201134300 +0000">
+		<title>Torres en la cocina - Platos marineros</title>
+		<desc>Los Hermanos Torres hacen un homenaje a la cocina marinera con dos platos: una cazuela de moluscos y un arroz negro con cañaillas y espardeñas.</desc>
+		<icon src="https://img2.rtve.es/v/3399703/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128140000 +0000" stop="20261128150000 +0000">
-		<title>THE WEEKLY MAG</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0c58f80f156844c090c240faf9945de8/Images/40869f97b3dd4f34acde8cb2b7964dbb" />
+	<programme channel="RTVE_Cocina.TV" start="20261201134300 +0000" stop="20261201141500 +0000">
+		<title>Torres en la cocina - Aquí no se tira nada</title>
+		<desc>Los Torres preparan como primera receta, un tartar de salmón y mango. Como segunda elaboración, unos panes al vapor rellenos.</desc>
+		<icon src="https://img2.rtve.es/v/3616388/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128150000 +0000" stop="20261128193000 +0000">
-		<title>EN JOC</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-20a3d8b6394e4abf_1793101595441" />
+	<programme channel="RTVE_Cocina.TV" start="20261201141500 +0000" stop="20261201144600 +0000">
+		<title>Torres en la cocina - Gazpacho de cerezas y raviolis de yema</title>
+		<desc>Ana Vega cuenta de dónde viene la receta del gazpacho, que se remonta al año 1747, y sus orígenes romanos más remotos. Los Torres hacen un gazpacho diferente con cereza. Además, construyen con hielo el plato en el que se servirá el gazpacho, y de segundo raviolis con yema de huevo en su interior.</desc>
+		<icon src="https://img2.rtve.es/v/4668061/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128193000 +0000" stop="20261128200000 +0000">
-		<title>NEX CAP DE SETMANA</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-34793baf017f4b9f_1793101886547" />
+	<programme channel="RTVE_Cocina.TV" start="20261201144600 +0000" stop="20261201151800 +0000">
+		<title>Torres en la cocina - Hoy cocina mi suegra</title>
+		<desc>Sergio ha invitado a Regina, su suegra, que le asesorará en la preparación de una auténtica feijoada brasileña. Javi ha invitado a Carmen para que prepare con él unos deliciosos calamares rellenos.</desc>
+		<icon src="https://img2.rtve.es/v/3470150/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128200000 +0000" stop="20261128211500 +0000">
-		<title>PRESENTACIÓ CB CANTAIRES TEMPORADA 2026-2027</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/b98fe654fe94466e80ac5902566ac4b9/Images/0e84c21407b841e9b8ab7f32149b635c" />
-		<category>SERIES</category>
+	<programme channel="RTVE_Cocina.TV" start="20261201151800 +0000" stop="20261201154700 +0000">
+		<title>A pedir de boca - Aceite de la Sierra de Segura</title>
+		<desc>Aceite DO. Sierra de Segura. D. O. Aceite Sierra de Segura.</desc>
+		<icon src="https://img2.rtve.es/v/659969/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128211500 +0000" stop="20261128213000 +0000">
-		<title>CONNEXIONS</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/b98fe654fe94466e80ac5902566ac4b9/Images/0e84c21407b841e9b8ab7f32149b635c" />
+	<programme channel="RTVE_Cocina.TV" start="20261201154700 +0000" stop="20261201161700 +0000">
+		<title>A pedir de boca - Aceite de Siurana</title>
+		<desc>Aceituna de Siurana.</desc>
+		<icon src="https://img2.rtve.es/v/648572/vertical/?h=400" />
 	</programme>
-	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261128213000 +0000" stop="20261129000000 +0000">
-		<title>ACTE CENTRAL DELS 50è ANIVERSARI DE L'HUTVC</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/b98fe654fe94466e80ac5902566ac4b9/Images/0e84c21407b841e9b8ab7f32149b635c" />
+	<programme channel="RTVE_Cocina.TV" start="20261201161700 +0000" stop="20261201164400 +0000">
+		<title>APDB - Queso de Flor de Guía y Galdar y queso herreño</title>
+		<desc>Quesos Flor de Guía y Herreño. Recorrido por las islas de Gran Canaria e Hierro para descubrir todos los secretos de elaboración de sus afamados quesos (quesos de flor y queso herreño). La calidad de estos quesos se basa principalmente en la raza y alimentación del ganado ovino autoctono y en la elaboración artesanal, que se ha ido transmitiendo a traves de generaciones. Histórico de emisiones: - 14/02/2001 - 06/05/2008.</desc>
+		<icon src="https://img2.rtve.es/v/66172/vertical/?h=400" />
+	</programme>
+	<programme channel="RTVE_Cocina.TV" start="20261201164400 +0000" stop="20261201171100 +0000">
+		<title>APDB - Queso denominación origen Majorero y queso Palmero</title>
+		<desc>Queso Majorero y Palmero. Quesos de Canarias, majorero y palmero.</desc>
+		<icon src="https://img2.rtve.es/v/638958/vertical/?h=400" />
+	</programme>
+	<programme channel="RTVE_Cocina.TV" start="20261201171100 +0000" stop="20261201174000 +0000">
+		<title>APDB - Botillo del Bierzo, vino DO. Bierzo y cecina de León</title>
+		<desc>Botillo Bierzo, vino Bierzo, cecina. Un viaje por León para descubrir algunos de sus alimentos de calidad más típicos.</desc>
+		<icon src="https://img2.rtve.es/v/77412/vertical/?h=400" />
+	</programme>
+	<programme channel="RTVE_Cocina.TV" start="20261201174000 +0000" stop="20261201181100 +0000">
+		<title>A pedir de boca - Vinos de Jerez</title>
+		<desc>Vinos de Jerez.</desc>
+		<icon src="https://img2.rtve.es/v/639258/vertical/?h=400" />
+	</programme>
+	<programme channel="RTVE_Cocina.TV" start="20261201181100 +0000" stop="20261201184000 +0000">
+		<title>El señor de los bosques - Joaquín Araújo</title>
+		<desc>El micólogo nos descubre los secretos del bosque; sus setas, los frutos y su vegetación.</desc>
+		<icon src="https://img2.rtve.es/v/4361478/vertical/?h=400" />
+	</programme>
+	<programme channel="RTVE_Cocina.TV" start="20261201184000 +0000" stop="20261201191000 +0000">
+		<title>El señor de los bosques - Sergio Peris-Mencheta</title>
+		<desc>Esta semana nos acompaña Sergio Peris-Mencheta, actor y director de teatro, en un recorrido por El Castañar de El Tiemblo en Ávila, lugar con ejemplares únicos y paraje extremadamente bello en otoño. Veremos Castañas, setas y curiosamente, Azafrán.</desc>
+		<icon src="https://img2.rtve.es/v/4377023/vertical/?h=400" />
+	</programme>
+	<programme channel="RTVE_Cocina.TV" start="20261201191000 +0000" stop="20261201194000 +0000">
+		<title>El señor de los bosques - Edu Soto</title>
+		<desc>Hoy nos acompaña Edu Soto, uno de los cómicos más reconocidos de nuestro país, hasta Rascafría, en el valle del Lozoya, a 1. 100 metros de altitud.</desc>
+		<icon src="https://img2.rtve.es/v/4390081/vertical/?h=400" />
+	</programme>
+	<programme channel="RTVE_Cocina.TV" start="20261201194000 +0000" stop="20261201200900 +0000">
+		<title>El señor de los bosques - Jorge Blass</title>
+		<desc>A 2. 000 metros de altura se encuentra la Laguna Negra, en Soria, un paisaje monumental de tupidos pinares salpicados de hayas y circos glaciares.</desc>
+		<icon src="https://img2.rtve.es/v/4396764/vertical/?h=400" />
+	</programme>
+	<programme channel="RTVE_Cocina.TV" start="20261201200900 +0000" stop="20261201203800 +0000">
+		<title>El señor de los bosques - Ouka Leele</title>
+		<desc>Ouka Leele, la fotógrafa española por antonomasia, visitará esta semana el Arroyo del Sestil del Maíllo, en la localidad madrileña de Canencia.</desc>
+		<icon src="https://img2.rtve.es/v/4407739/vertical/?h=400" />
+	</programme>
+	<programme channel="RTVE_Cocina.TV" start="20261201203800 +0000" stop="20261201210800 +0000">
+		<title>El señor de los bosques - Esther Arroyo</title>
+		<desc>La Sierra de las Nieves, en la provincia de Málaga, será hoy el escenario al que se subirá Esther Arroyo, Miss España 1990.</desc>
+		<icon src="https://img2.rtve.es/v/4420458/vertical/?h=400" />
+	</programme>
+	<programme channel="RTVE_Cocina.TV" start="20261201210800 +0000" stop="20261201215700 +0000">
+		<title>Cocina al punto con Peña y Tamara - Caballa de Isla Cristina</title>
+		<desc>La caballa de Isla Cristina. Hoy, el chef Peña visita Isla Cristina, en Huelva, donde se adentra en una conservera para ver cómo es el proceso que sigue la caballa. Por otro lado, Peña y Tamara cocinan Escabeche de caballa fresca y verduritas y Tartitas de coco, almendra y arándanos. Invitado: el periodista gastronómico Mike. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
+		<icon src="https://img2.rtve.es/v/5628768/vertical/?h=400" />
+	</programme>
+	<programme channel="RTVE_Cocina.TV" start="20261201215700 +0000" stop="20261201224900 +0000">
+		<title>Cocina al punto con Peña y Tamara - Buñuelos de manitas</title>
+		<desc>Buñuelos de manitas de cordero. Hoy, en Cocina al Punto, Peña y Tamara reciben a la chef Cristina Figueira que cocina con ellos su plato estrella: Arroz con galeras y nísperos. Además, elaboran dos exquisitas recetas: Buñuelos de manitas de cordero y Mini tartaletas de pasta brick. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
+		<icon src="https://img2.rtve.es/v/5711020/vertical/?h=400" />
+	</programme>
+	<programme channel="RTVE_Cocina.TV" start="20261201224900 +0000" stop="20261201233800 +0000">
+		<title>Cocina al punto con Peña y Tamara - El tomate del huerto</title>
+		<desc>Hoy Peña viaja hasta la provincia de Ávila para visitar la Huerta de Pepa Muñoz, chef del Qüenco de Pepa. Tamara y Peña cocinan: Tomate seco con muselina de espárragos y Puntaletes con calamares y pesto. Invitada: la directora de cine Icíar Bollaín. Ágatha Ruiz de la Prada,Ana Guerra,Begoña Fraire,Blanca Padilla,Cecilia Gómez,Cristina Figueira,Javier García Peña,José Mota,María Gómez García,Miriam Diaz Aroca,Natalia de Molina,Rocío Muñoz,Santi Rodríguez,Soraya Arnelas,Tamara Falcó.</desc>
+		<icon src="https://img2.rtve.es/v/5661112/vertical/?h=400" />
 	</programme>
 	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261129000000 +0000" stop="20261129003000 +0000">
 		<title>LA CADIRA</title>
@@ -1192,166 +1091,6 @@
 	<programme channel="Xarxa_Canal_Terres_Ebre.TV" start="20261130213000 +0000" stop="20261130230000 +0000">
 		<title>MINUT 91: Dilluns</title>
 		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/Minut-91--CARRUSSEL-LAXARXA-1064x609px_1760628304943" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128000000 +0000" stop="20261128003000 +0000">
-		<title>Aventurístic</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-5304500dd5184b19_1793101898001" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128003000 +0000" stop="20261128010000 +0000">
-		<title>SPI+TV</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a3c554b02d164a0e_1793101918259" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128010000 +0000" stop="20261128013000 +0000">
-		<title>Notícies 12. Edició vespre</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/NOTI VESPRE 041124_1761289524396" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128013000 +0000" stop="20261128020000 +0000">
-		<title>Notícies 12. Edició esports</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/35fb7e6bd71744cd920462b0d7507803/Images/433049fa8bba431e9b408a9abb8d3c52" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128020000 +0000" stop="20261128023000 +0000">
-		<title>Aventurístic</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-5304500dd5184b19_1793101898001" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128023000 +0000" stop="20261128030000 +0000">
-		<title>SPI+TV</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a3c554b02d164a0e_1793101918259" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128030000 +0000" stop="20261128033000 +0000">
-		<title>Notícies 12. Edició vespre</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/NOTI VESPRE 041124_1761289524396" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128033000 +0000" stop="20261128040000 +0000">
-		<title>Notícies 12. Edició esports</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/35fb7e6bd71744cd920462b0d7507803/Images/433049fa8bba431e9b408a9abb8d3c52" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128040000 +0000" stop="20261128043000 +0000">
-		<title>Aventurístic</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-5304500dd5184b19_1793101898001" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128043000 +0000" stop="20261128050000 +0000">
-		<title>SPI+TV</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a3c554b02d164a0e_1793101918259" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128050000 +0000" stop="20261128053000 +0000">
-		<title>Notícies 12. Edició vespre</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/NOTI VESPRE 041124_1761289524396" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128053000 +0000" stop="20261128060000 +0000">
-		<title>Notícies 12. Edició esports</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/35fb7e6bd71744cd920462b0d7507803/Images/433049fa8bba431e9b408a9abb8d3c52" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128060000 +0000" stop="20261128063000 +0000">
-		<title>Aventurístic</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-5304500dd5184b19_1793101898001" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128063000 +0000" stop="20261128070000 +0000">
-		<title>SPI+TV</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a3c554b02d164a0e_1793101918259" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128070000 +0000" stop="20261128073000 +0000">
-		<title>Notícies 12. Edició vespre</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/NOTI VESPRE 041124_1761289524396" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128073000 +0000" stop="20261128080000 +0000">
-		<title>Notícies 12. Edició esports</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/35fb7e6bd71744cd920462b0d7507803/Images/433049fa8bba431e9b408a9abb8d3c52" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128080000 +0000" stop="20261128090000 +0000">
-		<title>Catacrak</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/35fb7e6bd71744cd920462b0d7507803/Images/433049fa8bba431e9b408a9abb8d3c52" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128090000 +0000" stop="20261128093000 +0000">
-		<title>Notícies 12. Edició vespre</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/NOTI VESPRE 041124_1761289524396" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128093000 +0000" stop="20261128100000 +0000">
-		<title>Notícies 12. Edició esports</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/35fb7e6bd71744cd920462b0d7507803/Images/433049fa8bba431e9b408a9abb8d3c52" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128100000 +0000" stop="20261128103000 +0000">
-		<title>Aventurístic</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-5304500dd5184b19_1793101898001" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128103000 +0000" stop="20261128110000 +0000">
-		<title>SPI+TV</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a3c554b02d164a0e_1793101918259" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128110000 +0000" stop="20261128113000 +0000">
-		<title>Recórrer</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6087b5a2ea864e13844208e6de0b7ef4/Images/1a2641642eb248bb9b9f03165eca893d" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128113000 +0000" stop="20261128120000 +0000">
-		<title>+ Bàsquet</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/367b845f85a64770818f82aa821194b2/Images/651b0224e04b4edaa23b9b83f84b4f1d" />
-		<category>SPORTS</category>
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128120000 +0000" stop="20261128123000 +0000">
-		<title>Aixeca i Pica</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/c20166334a5d450d86369321b46a1d3a/Images/f9c67c364bbb47cd82b3076a5f73215c" />
-		<category>SPORTS</category>
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128123000 +0000" stop="20261128130000 +0000">
-		<title>La tertúlia del Dorsal 12</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/D12 110225_1739285400941" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128130000 +0000" stop="20261128140000 +0000">
-		<title>La setmana</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/Laura La setmana 2_1742558703086" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128140000 +0000" stop="20261128143000 +0000">
-		<title>Revolució</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/d67e5fb358284badb5baf69cec70fadb/Images/7a71ad1e494948df8c3398cb8798ec56" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128143000 +0000" stop="20261128150000 +0000">
-		<title>Zeros i uns</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/9690a9b46c5d4d32a5e882e2cd6460be/Images/a37d165a534f430481b333eef6a0deeb" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128150000 +0000" stop="20261128193000 +0000">
-		<title>En joc. Edició dissabte</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-20a3d8b6394e4abf_1793101595441" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128193000 +0000" stop="20261128203000 +0000">
-		<title>La setmana</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/Laura La setmana 2_1742558703086" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128203000 +0000" stop="20261128210000 +0000">
-		<title>Teló de fons</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/692121a120f84ad2b779dee628860e5b/Images/20c090cb1193436c987aafa8ef412a3a" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128210000 +0000" stop="20261128213000 +0000">
-		<title>[Re]poblem</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/eb2b197c656845fb9ad98bf872d5f1ba/Images/ed6d7aba2fbf40bb948cc96c96601675" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128213000 +0000" stop="20261128220000 +0000">
-		<title>Com la nit i el dia. On tour</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/ON TOUR ok_1795012684074" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128220000 +0000" stop="20261128223000 +0000">
-		<title>Gaudeix la festa</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/53ed4b04f77e43428dca138fcf814c54/Images/85523e107eec48fcb1fd3610ca86232d" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128223000 +0000" stop="20261128230000 +0000">
-		<title>Aventurístic</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-5304500dd5184b19_1793101898001" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128230000 +0000" stop="20261128233000 +0000">
-		<title>Veus que inspiren</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/2a14cf7c1f234f0eb6c165f3399bd362/Images/fc985fa91e934f60a590ae9076065946" />
-	</programme>
-	<programme channel="Xarxa_TAC12.TV" start="20261128233000 +0000" stop="20261129000000 +0000">
-		<title>SPI+TV</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a3c554b02d164a0e_1793101918259" />
 	</programme>
 	<programme channel="Xarxa_TAC12.TV" start="20261129000000 +0000" stop="20261129003000 +0000">
 		<title>Com la nit i el dia. On tour</title>
@@ -1612,114 +1351,15 @@
 		<title>29N. L'endemà</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/35fb7e6bd71744cd920462b0d7507803/Images/433049fa8bba431e9b408a9abb8d3c52" />
 	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128003000 +0000" stop="20261128010000 +0000">
-		<title>En Primera Persona (R)</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4118c191b5dc4aea876a0d67a63a46ec/Images/f3b27bc04e6541b39c2046b99bbf7088" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128010000 +0000" stop="20261128013000 +0000">
-		<title>Spi+TV (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a3c554b02d164a0e_1793101918259" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128013000 +0000" stop="20261128020000 +0000">
-		<title>Torna-la a Tocar (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA TORNA-LA_1743077926461" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128020000 +0000" stop="20261128030000 +0000">
-		<title>El Termòmetre (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA EL TERMÃ\u0092METRE_1743077637751" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128030000 +0000" stop="20261128033000 +0000">
-		<title>Spi+TV (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a3c554b02d164a0e_1793101918259" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128033000 +0000" stop="20261128040000 +0000">
-		<title>Torna-la a Tocar (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA TORNA-LA_1743077926461" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128040000 +0000" stop="20261128050000 +0000">
-		<title>La Mar De Bé (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/LA MAR DE BÃ\u0089_1784198328067" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128050000 +0000" stop="20261128053000 +0000">
-		<title>Aventurístic (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-5304500dd5184b19_1793101898001" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128053000 +0000" stop="20261128060000 +0000">
-		<title>L'Informatiu (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/â\u0080\u008Cinfo_1790158188154" />
+	<programme channel="Xarxa_TAC12.TV" start="20261130230000 +0000" stop="20261130233000 +0000">
+		<title>Notícies 12. Edició vespre</title>
+		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/NOTI VESPRE 041124_1761289524396" />
 		<category>NEWS</category>
 	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128060000 +0000" stop="20261128070000 +0000">
-		<title>Com Més Serem (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/FRAME_CMS_1727361008361" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128070000 +0000" stop="20261128080000 +0000">
-		<title>Espai Obert (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/ESPAI OBERT_1784198541141" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128080000 +0000" stop="20261128083000 +0000">
-		<title>Catakrac</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/3cb9a87db82c409daacc0af584f21422/Images/167a57f0c0534133ade3db75b2f843df" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128083000 +0000" stop="20261128090000 +0000">
-		<title>Gent de Sabadell (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/GENT DE SABADELL_1784198496476" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128090000 +0000" stop="20261128100000 +0000">
-		<title>Connecta't (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/CONNECTA'T_1788181635131" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128100000 +0000" stop="20261128103000 +0000">
-		<title>Gent de Sabadell (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/GENT DE SABADELL_1784198496476" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128103000 +0000" stop="20261128113000 +0000">
-		<title>Espai Obert (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/ESPAI OBERT_1784198541141" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128113000 +0000" stop="20261128123000 +0000">
-		<title>La Mar De Bé (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/LA MAR DE BÃ\u0089_1784198328067" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128123000 +0000" stop="20261128133000 +0000">
-		<title>Connecta't (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/CONNECTA'T_1788181635131" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128133000 +0000" stop="20261128140000 +0000">
-		<title>En Primera Persona (R)</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4118c191b5dc4aea876a0d67a63a46ec/Images/f3b27bc04e6541b39c2046b99bbf7088" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128140000 +0000" stop="20261128150000 +0000">
-		<title>The Weekly Mag</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0c58f80f156844c090c240faf9945de8/Images/40869f97b3dd4f34acde8cb2b7964dbb" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128150000 +0000" stop="20261128193000 +0000">
-		<title>En Joc</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-20a3d8b6394e4abf_1793101595441" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128193000 +0000" stop="20261128200000 +0000">
-		<title>NEX Cap de Setmana</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-34793baf017f4b9f_1793101886547" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128200000 +0000" stop="20261128203000 +0000">
-		<title>Protagonistes (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/PROTAGONISTES_1788181554584" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128203000 +0000" stop="20261128210000 +0000">
-		<title>Teló de Fons</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/692121a120f84ad2b779dee628860e5b/Images/20c090cb1193436c987aafa8ef412a3a" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128210000 +0000" stop="20261128213000 +0000">
-		<title>[Re]poblem</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/eb2b197c656845fb9ad98bf872d5f1ba/Images/ed6d7aba2fbf40bb948cc96c96601675" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128213000 +0000" stop="20261128220000 +0000">
-		<title>Veus que inspiren</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/2a14cf7c1f234f0eb6c165f3399bd362/Images/fc985fa91e934f60a590ae9076065946" />
-	</programme>
-	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261128233000 +0000" stop="20261129000000 +0000">
-		<title>Gent de Sabadell (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/GENT DE SABADELL_1784198496476" />
+	<programme channel="Xarxa_TAC12.TV" start="20261130233000 +0000" stop="20261201000000 +0000">
+		<title>Notícies 12. Edició esports</title>
+		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/35fb7e6bd71744cd920462b0d7507803/Images/433049fa8bba431e9b408a9abb8d3c52" />
+		<category>NEWS</category>
 	</programme>
 	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261129000000 +0000" stop="20261129010000 +0000">
 		<title>Espai Obert (R)</title>
@@ -1928,164 +1568,6 @@
 	<programme channel="Xarxa_TV_Sabadell_Valles.TV" start="20261130223000 +0000" stop="20261130233000 +0000">
 		<title>L'Arlequinat (R)</title>
 		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/L'ARLEQUINAT_1790158035011" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128003000 +0000" stop="20261128010000 +0000">
-		<title>AVENTURÍSTIC</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-5304500dd5184b19_1793101898001" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128010000 +0000" stop="20261128013000 +0000">
-		<title>NOTÍCIES Resum (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/CLARA CON LOGO_1757514266059" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128013000 +0000" stop="20261128020000 +0000">
-		<title>QÜESTIÓ DE FONS (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/JORDI QDF_1759163070243" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128020000 +0000" stop="20261128023000 +0000">
-		<title>NOTÍCIES Resum (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/CLARA CON LOGO_1757514266059" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128023000 +0000" stop="20261128030000 +0000">
-		<title>CONNECTA 10 COMARQUES</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/C10C_1768922066598" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128030000 +0000" stop="20261128033000 +0000">
-		<title>NOTÍCIES Resum (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/CLARA CON LOGO_1757514266059" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128033000 +0000" stop="20261128040000 +0000">
-		<title>QÜESTIÓ DE FONS (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/JORDI QDF_1759163070243" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128040000 +0000" stop="20261128050000 +0000">
-		<title>LA PORTERIA</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-701bc533981e4cdb_1793101901859" />
-		<category>SPORTS</category>
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128050000 +0000" stop="20261128053000 +0000">
-		<title>NOTÍCIES Resum (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/CLARA CON LOGO_1757514266059" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128053000 +0000" stop="20261128060000 +0000">
-		<title>AVENTURÍSTIC</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-5304500dd5184b19_1793101898001" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128060000 +0000" stop="20261128063000 +0000">
-		<title>LA COMARCAL (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/LA COMARCAL 2025 CLARA_1757518342309" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128063000 +0000" stop="20261128070000 +0000">
-		<title>CAMINANT PER CATALUNYA</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/d7cb7cccdf3949aaa141036aab7eef48/Images/1d451e78755a4bc2b4c6419bb87ca6b9" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128070000 +0000" stop="20261128073000 +0000">
-		<title>NOTÍCIES Resum (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/CLARA CON LOGO_1757514266059" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128073000 +0000" stop="20261128080000 +0000">
-		<title>FOT-LI (R)</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/a70fc167fb5f47f095f0a35a2174d87c/Images/8743e6be6d42410eab80e5acfb316e6e" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128080000 +0000" stop="20261128090000 +0000">
-		<title>CATACRACK</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/a70fc167fb5f47f095f0a35a2174d87c/Images/8743e6be6d42410eab80e5acfb316e6e" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128090000 +0000" stop="20261128093000 +0000">
-		<title>NOTÍCIES Resum (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/CLARA CON LOGO_1757514266059" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128093000 +0000" stop="20261128100000 +0000">
-		<title>+BÀSQUET</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/367b845f85a64770818f82aa821194b2/Images/651b0224e04b4edaa23b9b83f84b4f1d" />
-		<category>SPORTS</category>
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128100000 +0000" stop="20261128103000 +0000">
-		<title>FOT-LI (R)</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/a70fc167fb5f47f095f0a35a2174d87c/Images/8743e6be6d42410eab80e5acfb316e6e" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128103000 +0000" stop="20261128110000 +0000">
-		<title>LA COMARCAL (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/LA COMARCAL 2025 CLARA_1757518342309" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128110000 +0000" stop="20261128113000 +0000">
-		<title>CAMINANT PER CATALUNYA</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/d7cb7cccdf3949aaa141036aab7eef48/Images/1d451e78755a4bc2b4c6419bb87ca6b9" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128113000 +0000" stop="20261128120000 +0000">
-		<title>AIXECA I PICA</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/c20166334a5d450d86369321b46a1d3a/Images/f9c67c364bbb47cd82b3076a5f73215c" />
-		<category>SPORTS</category>
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128120000 +0000" stop="20261128123000 +0000">
-		<title>NOTÍCIES Resum (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/CLARA CON LOGO_1757514266059" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128123000 +0000" stop="20261128130000 +0000">
-		<title>TELÓ DE FONS</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/692121a120f84ad2b779dee628860e5b/Images/20c090cb1193436c987aafa8ef412a3a" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128130000 +0000" stop="20261128133000 +0000">
-		<title>NOTÍCIES Resum (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/CLARA CON LOGO_1757514266059" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128133000 +0000" stop="20261128140000 +0000">
-		<title>LA COMARCAL (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/LA COMARCAL 2025 CLARA_1757518342309" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128140000 +0000" stop="20261128150000 +0000">
-		<title>THE WEEKLY MAG</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0c58f80f156844c090c240faf9945de8/Images/40869f97b3dd4f34acde8cb2b7964dbb" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128150000 +0000" stop="20261128193000 +0000">
-		<title>EN JOC DISSABTE</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/a70fc167fb5f47f095f0a35a2174d87c/Images/8743e6be6d42410eab80e5acfb316e6e" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128193000 +0000" stop="20261128200000 +0000">
-		<title>NEX CAP DE SETMANA</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-34793baf017f4b9f_1793101886547" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128200000 +0000" stop="20261128203000 +0000">
-		<title>NOTÍCIES Resum (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/CLARA CON LOGO_1757514266059" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128203000 +0000" stop="20261128210000 +0000">
-		<title>TELÓ DE FONS</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/692121a120f84ad2b779dee628860e5b/Images/20c090cb1193436c987aafa8ef412a3a" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128210000 +0000" stop="20261128213000 +0000">
-		<title>(RE)POBLEM</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/eb2b197c656845fb9ad98bf872d5f1ba/Images/ed6d7aba2fbf40bb948cc96c96601675" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128213000 +0000" stop="20261128220000 +0000">
-		<title>VEUS QUE INSPIREN</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/2a14cf7c1f234f0eb6c165f3399bd362/Images/fc985fa91e934f60a590ae9076065946" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128220000 +0000" stop="20261128223000 +0000">
-		<title>NOTÍCIES Resum (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/CLARA CON LOGO_1757514266059" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128223000 +0000" stop="20261128230000 +0000">
-		<title>LA COMARCAL (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/LA COMARCAL 2025 CLARA_1757518342309" />
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128230000 +0000" stop="20261128233000 +0000">
-		<title>NOTÍCIES Resum (R)</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/CLARA CON LOGO_1757514266059" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261128233000 +0000" stop="20261129040000 +0000">
-		<title>EN JOC DISSABTE</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/a70fc167fb5f47f095f0a35a2174d87c/Images/8743e6be6d42410eab80e5acfb316e6e" />
 	</programme>
 	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261129040000 +0000" stop="20261129043000 +0000">
 		<title>NOTÍCIES Resum (R)</title>
@@ -2306,431 +1788,143 @@
 		<title>CERCLE CENTRAL (R)</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/a70fc167fb5f47f095f0a35a2174d87c/Images/8743e6be6d42410eab80e5acfb316e6e" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128000005 +0000" stop="20261128015921 +0000">
-		<title>No title</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128015921 +0000" stop="20261128064500 +0000">
-		<title>Bonus Music</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-		<category>MUSIC</category>
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128064500 +0000" stop="20261128073119 +0000">
-		<title>No title</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128073119 +0000" stop="20261128080000 +0000">
-		<title>Sindicats</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128080000 +0000" stop="20261128085959 +0000">
-		<title>Infantil: Catakrac i Una mà de contes</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-		<category>KIDS</category>
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128085959 +0000" stop="20261128094850 +0000">
-		<title>Connecta Lleida Pirineus</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128094850 +0000" stop="20261128120146 +0000">
-		<title>No title</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128120146 +0000" stop="20261128123133 +0000">
-		<title>SPI+Tv</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a3c554b02d164a0e_1793101918259" />
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128123133 +0000" stop="20261128130008 +0000">
-		<title>Noticies_Lleida_ed_Vespre_27_11</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
+	<programme channel="Xarxa_Canal_Reus_TV.TV" start="20261130230000 +0000" stop="20261130233000 +0000">
+		<title>NOTÍCIES Vespre (R)</title>
+		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/NOTICIES VESPRE 2025 JORDI OTT_1759163102499" />
 		<category>NEWS</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128130008 +0000" stop="20261128140001 +0000">
-		<title>Cafeïna: Esclerosi Múltiple</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/fra_AFEINA_IN_2021-04_1737102781401" />
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128140001 +0000" stop="20261128150000 +0000">
-		<title>The Weekly Mag</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/0c58f80f156844c090c240faf9945de8/Images/40869f97b3dd4f34acde8cb2b7964dbb" />
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128150000 +0000" stop="20261128170140 +0000">
-		<title>En joc. Dissabte</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128170140 +0000" stop="20261128172531 +0000">
-		<title>RAF 2026: resum</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128172531 +0000" stop="20261128175850 +0000">
-		<title>DJ DE LLEIDA</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128175850 +0000" stop="20261128175931 +0000">
-		<title>Hoquei en Joc: Vila Sana</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128175931 +0000" stop="20261128184934 +0000">
-		<title>No title</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128184934 +0000" stop="20261128193650 +0000">
-		<title>Hoquei en Joc: Vila Sana</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128193650 +0000" stop="20261128200650 +0000">
-		<title>NEX cap de setmana</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-34793baf017f4b9f_1793101886547" />
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128200650 +0000" stop="20261128210651 +0000">
-		<title>Lleida Activa</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128210651 +0000" stop="20261128215349 +0000">
-		<title>Premis Culturàlia 2026 - catifa vermella</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-		<category>CULTURE</category>
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128215349 +0000" stop="20261128232259 +0000">
-		<title>Premis Culturàlia 2026 - gala</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-		<category>CULTURE</category>
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261128232259 +0000" stop="20261129002055 +0000">
-		<title>Misteris</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129002055 +0000" stop="20261129073455 +0000">
-		<title>Bonus Music</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-		<category>MUSIC</category>
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129073455 +0000" stop="20261129074847 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129065959 +0000" stop="20261129095959 +0000">
 		<title>Sindicats</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129074847 +0000" stop="20261129090743 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129095959 +0000" stop="20261129112459 +0000">
 		<title>Missa de Montserrat</title>
 		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-69d0a28592244255_1793101900442" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129090743 +0000" stop="20261129113600 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129112459 +0000" stop="20261129133959 +0000">
 		<title>En joc. Futbol</title>
 		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-b374a1840d374985_1793101923080" />
 		<category>SPORTS</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129113600 +0000" stop="20261129114852 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129133959 +0000" stop="20261129140204 +0000">
 		<title>NEX Migdia - Especial Eleccions generals 29N</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129114852 +0000" stop="20261129124847 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129140204 +0000" stop="20261129150001 +0000">
 		<title>Lleida Activa</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129124847 +0000" stop="20261129171847 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129150001 +0000" stop="20261129193001 +0000">
 		<title>En joc. Diumenge</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/2b4904102fa54c5891d3fe5ee6354864/Images/0f7c48af1c57417584e4b2166ea5e482" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129171847 +0000" stop="20261129174915 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129193001 +0000" stop="20261129195832 +0000">
 		<title>Revolució</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129174915 +0000" stop="20261129181935 +0000">
-		<title>Deejay's de Lleida</title>
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129195832 +0000" stop="20261129202959 +0000">
+		<title>DJ DE LLEIDA</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129181935 +0000" stop="20261129204941 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129202959 +0000" stop="20261129230334 +0000">
 		<title>29N: Eleccions Generals</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129204941 +0000" stop="20261129213441 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129230334 +0000" stop="20261129234834 +0000">
 		<title>Premis Culturàlia 2026 - catifa vermella</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 		<category>CULTURE</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129213441 +0000" stop="20261129230147 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261129234834 +0000" stop="20261130011540 +0000">
 		<title>Premis Culturàlia 2026 - gala</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 		<category>CULTURE</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261129230147 +0000" stop="20261130054031 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130011540 +0000" stop="20261130075424 +0000">
 		<title>Bonus Music</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 		<category>MUSIC</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130054031 +0000" stop="20261130074031 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130075424 +0000" stop="20261130095425 +0000">
 		<title>Notícies en xarxa - Matí</title>
 		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-477c576702fd4e56_1793101896118" />
 		<category>NEWS</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130074031 +0000" stop="20261130091031 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130095425 +0000" stop="20261130112425 +0000">
 		<title>Efecte Mosaic. Matí</title>
 		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-056710b6cd7d499a_1793101592854" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130091031 +0000" stop="20261130095714 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130112425 +0000" stop="20261130121107 +0000">
 		<title>Premis Culturàlia 2026 - catifa vermella</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 		<category>CULTURE</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130095714 +0000" stop="20261130112529 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130121107 +0000" stop="20261130133922 +0000">
 		<title>Premis Culturàlia 2026 - gala</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 		<category>CULTURE</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130112529 +0000" stop="20261130122154 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130133922 +0000" stop="20261130143547 +0000">
 		<title>Lleida Activa</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130122154 +0000" stop="20261130124031 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130143547 +0000" stop="20261130145424 +0000">
 		<title>DIS: Mireia Seró</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130124031 +0000" stop="20261130131031 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130145424 +0000" stop="20261130152424 +0000">
 		<title>Noticies Lleida ed. Migdia</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 		<category>NEWS</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130131031 +0000" stop="20261130141331 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130152424 +0000" stop="20261130162724 +0000">
 		<title>La porteria</title>
 		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-701bc533981e4cdb_1793101901859" />
 		<category>SPORTS</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130141331 +0000" stop="20261130144059 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130162724 +0000" stop="20261130165452 +0000">
 		<title>Aixeca i Pica</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/c20166334a5d450d86369321b46a1d3a/Images/f9c67c364bbb47cd82b3076a5f73215c" />
 		<category>SPORTS</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130144059 +0000" stop="20261130151031 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130165452 +0000" stop="20261130172425 +0000">
 		<title>Noticies Lleida ed. Migdia</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 		<category>NEWS</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130151031 +0000" stop="20261130164031 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130172425 +0000" stop="20261130185425 +0000">
 		<title>Efecte Mosaic. Tarda</title>
 		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-677f863376a7456e_1793101899851" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130164031 +0000" stop="20261130171031 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130185425 +0000" stop="20261130192425 +0000">
 		<title>Inauguració de la instal·lació de Nadal de l'IEI</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130171031 +0000" stop="20261130174031 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130192425 +0000" stop="20261130195424 +0000">
 		<title>Connecta Lleida Pirineus</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130174031 +0000" stop="20261130184031 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130195424 +0000" stop="20261130205424 +0000">
 		<title>180º</title>
 		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a4c0b3ca978444c4_1793101918965" />
 		<category>MUSIC</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130184031 +0000" stop="20261130191031 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130205424 +0000" stop="20261130212424 +0000">
 		<title>Inauguració de la instal·lació de Nadal de l'IEI</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130191031 +0000" stop="20261130195845 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130212424 +0000" stop="20261130221238 +0000">
 		<title>Noticies Lleida ed. Vespre</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
 		<category>NEWS</category>
 	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130195845 +0000" stop="20261130201645 +0000">
+	<programme channel="Xarxa_LleidaTV.TV" start="20261130221238 +0000" stop="20261130223039 +0000">
 		<title>DIS</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130201645 +0000" stop="20261130215045 +0000">
-		<title>+Lleida</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-	</programme>
-	<programme channel="Xarxa_LleidaTV.TV" start="20261130215045 +0000" stop="20261130223551 +0000">
-		<title>Noticies Lleida ed. Vespre</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-		<category>NEWS</category>
 	</programme>
 	<programme channel="Xarxa_LleidaTV.TV" start="20261130223551 +0000" stop="20261130225057 +0000">
 		<title>DIS</title>
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/4717e98daf50416982f71c7db0389a14/Images/ec4f1aa95487408b86b3d3058d833d09" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128000000 +0000" stop="20261128003000 +0000">
-		<title>L'informatiu vespre</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_Informatiu vespre_1769715788491" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128003000 +0000" stop="20261128010000 +0000">
-		<title>La Rambla</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_La Rambla_1709741957412" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128010000 +0000" stop="20261128013000 +0000">
-		<title>L'informatiu vespre</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_Informatiu vespre_1769715788491" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128013000 +0000" stop="20261128020000 +0000">
-		<title>Recórrer</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6087b5a2ea864e13844208e6de0b7ef4/Images/1a2641642eb248bb9b9f03165eca893d" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128020000 +0000" stop="20261128023000 +0000">
-		<title>L'informatiu vespre</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_Informatiu vespre_1769715788491" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128023000 +0000" stop="20261128024500 +0000">
-		<title>Sortim?</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_sortim_1740154567035" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128024500 +0000" stop="20261128030000 +0000">
-		<title>Assaig General</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_assaig general_1775677002489" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128030000 +0000" stop="20261128033000 +0000">
-		<title>L'informatiu vespre</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_Informatiu vespre_1769715788491" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128033000 +0000" stop="20261128040000 +0000">
-		<title>Zona Esportiva</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_Zona Esportiva_1769714971212" />
-		<category>SPORTS</category>
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128040000 +0000" stop="20261128043000 +0000">
-		<title>L'informatiu vespre</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_Informatiu vespre_1769715788491" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128043000 +0000" stop="20261128050000 +0000">
-		<title>La Rambla</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_La Rambla_1709741957412" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128050000 +0000" stop="20261128053000 +0000">
-		<title>L'informatiu vespre</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_Informatiu vespre_1769715788491" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128053000 +0000" stop="20261128060000 +0000">
-		<title>Recórrer</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6087b5a2ea864e13844208e6de0b7ef4/Images/1a2641642eb248bb9b9f03165eca893d" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128060000 +0000" stop="20261128063000 +0000">
-		<title>L'informatiu vespre</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_Informatiu vespre_1769715788491" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128063000 +0000" stop="20261128064500 +0000">
-		<title>Sortim?</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_sortim_1740154567035" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128064500 +0000" stop="20261128070000 +0000">
-		<title>Assaig General</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_assaig general_1775677002489" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128070000 +0000" stop="20261128073000 +0000">
-		<title>L'informatiu vespre</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_Informatiu vespre_1769715788491" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128073000 +0000" stop="20261128080000 +0000">
-		<title>La Rambla</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_La Rambla_1709741957412" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128080000 +0000" stop="20261128090000 +0000">
-		<title>Catakrac</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/3cb9a87db82c409daacc0af584f21422/Images/167a57f0c0534133ade3db75b2f843df" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128090000 +0000" stop="20261128093000 +0000">
-		<title>L'informatiu vespre</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_Informatiu vespre_1769715788491" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128093000 +0000" stop="20261128100000 +0000">
-		<title>Recórrer</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6087b5a2ea864e13844208e6de0b7ef4/Images/1a2641642eb248bb9b9f03165eca893d" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128100000 +0000" stop="20261128103000 +0000">
-		<title>L'informatiu vespre</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_Informatiu vespre_1769715788491" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128103000 +0000" stop="20261128104500 +0000">
-		<title>Sortim?</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_sortim_1740154567035" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128104500 +0000" stop="20261128110000 +0000">
-		<title>Assaig General</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_assaig general_1775677002489" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128110000 +0000" stop="20261128113000 +0000">
-		<title>L'informatiu LSC</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_Informatiu sords_1709741928082" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128113000 +0000" stop="20261128120000 +0000">
-		<title>Zona Esportiva</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_Zona Esportiva_1769714971212" />
-		<category>SPORTS</category>
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128120000 +0000" stop="20261128123000 +0000">
-		<title>Info Gran Penedès</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_Info Gran Penedes_1716393608087" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128123000 +0000" stop="20261128130000 +0000">
-		<title>Recórrer</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6087b5a2ea864e13844208e6de0b7ef4/Images/1a2641642eb248bb9b9f03165eca893d" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128130000 +0000" stop="20261128134500 +0000">
-		<title>Les notícies de la setmana</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_Les Noticies de la setmana_1716393656783" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128134500 +0000" stop="20261128140000 +0000">
-		<title>Sortim?</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_sortim_1740154567035" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128140000 +0000" stop="20261128143000 +0000">
-		<title>SPi+TV</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a3c554b02d164a0e_1793101918259" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128143000 +0000" stop="20261128150000 +0000">
-		<title>Torna-la a tocar, Sam</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-1a36176566fe4405_1793101594097" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128150000 +0000" stop="20261128193000 +0000">
-		<title>En Joc</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-20a3d8b6394e4abf_1793101595441" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128193000 +0000" stop="20261128200000 +0000">
-		<title>Notícies en xarxa</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-477c576702fd4e56_1793101896118" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128200000 +0000" stop="20261128204500 +0000">
-		<title>Les notícies de la setmana</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_Les Noticies de la setmana_1716393656783" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128204500 +0000" stop="20261128210000 +0000">
-		<title>Sortim?</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_sortim_1740154567035" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128210000 +0000" stop="20261128213000 +0000">
-		<title>SPi+TV</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-a3c554b02d164a0e_1793101918259" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128213000 +0000" stop="20261128220000 +0000">
-		<title>Torna-la a tocar, Sam</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/cott-vod-1a36176566fe4405_1793101594097" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128220000 +0000" stop="20261128223000 +0000">
-		<title>Recórrer</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/6087b5a2ea864e13844208e6de0b7ef4/Images/1a2641642eb248bb9b9f03165eca893d" />
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128223000 +0000" stop="20261128230000 +0000">
-		<title>Aixeca i Pica</title>
-		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/c20166334a5d450d86369321b46a1d3a/Images/f9c67c364bbb47cd82b3076a5f73215c" />
-		<category>SPORTS</category>
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128230000 +0000" stop="20261128234500 +0000">
-		<title>Les notícies de la setmana</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_Les Noticies de la setmana_1716393656783" />
-		<category>NEWS</category>
-	</programme>
-	<programme channel="Xarxa_Penedes_TV.TV" start="20261128234500 +0000" stop="20261129000000 +0000">
-		<title>Assaig General</title>
-		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_assaig general_1775677002489" />
 	</programme>
 	<programme channel="Xarxa_Penedes_TV.TV" start="20261129000000 +0000" stop="20261129003000 +0000">
 		<title>SPi+TV</title>
@@ -3105,159 +2299,14 @@
 		<icon src="https://d22hf6hy3vcb1o.cloudfront.net:443/Tenant_1/Asset/c20166334a5d450d86369321b46a1d3a/Images/f9c67c364bbb47cd82b3076a5f73215c" />
 		<category>SPORTS</category>
 	</programme>
-	<programme channel="TVE_STAR.TV" start="20261127232500 +0000" stop="20261128002500 +0000">
-		<title>Salón De Té La Moderna</title>
-		<desc>Melodrama ambientado en el Madrid de 1930, cuenta las historias de un grupo de mujeres trabajadoras de uno de los salones de té más distinguidos de la capital.</desc>
-		<icon src="https://img.rtve.es/imagenes/salon-de-te-la-moderna/01726834028040.jpg" />
-		<category>SERIES</category>
+	<programme channel="Xarxa_Penedes_TV.TV" start="20261130230000 +0000" stop="20261130233000 +0000">
+		<title>Info Gran Penedès</title>
+		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_Info Gran Penedes_1716393608087" />
 	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128002500 +0000" stop="20261128012000 +0000">
-		<title>Acacias, 38</title>
-		<desc>Serie coral, ambientada en 1899, con los sucesos de un edificio de la burguesía de finales del siglo XIX en un barrio lleno de situaciones variopintas.</desc>
-		<icon src="https://img.rtve.es/imagenes/acacias-38/1596531925334.jpg" />
-		<category>SERIES</category>
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128012000 +0000" stop="20261128022000 +0000">
-		<title>La Promesa</title>
-		<desc>Una mujer, una venganza y una gran historia de amor son los ingredientes de 'La Promesa'.</desc>
-		<icon src="https://img.rtve.es/imagenes/la-promesa/01768553868995.jpg" />
-		<category>SERIES</category>
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128022000 +0000" stop="20261128031500 +0000">
-		<title>Bocas De Arena (Último Capítulo)</title>
-		<desc>(Des)Aparecer. Una leyenda marinera dice que a quien cuente los secretos de la mar en tierra se le llenará la boca de arena, porque las palabras llevadas a tierra siempre dejan huella...</desc>
-		<icon src="https://img.rtve.es/imagenes/bocas-de-arena-hondar-ahoak/01759139005529.jpg" />
-		<category>SERIES</category>
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128031500 +0000" stop="20261128040500 +0000">
-		<title>Denominación De Origen</title>
-		<desc>'Denominación  de  Origen' es  el  retrato  más  íntimo,  humano  y  exclusivo  que  se  ha  realizado sobre  una  selección  española  de  fútbol.</desc>
-		<icon src="https://img.rtve.es/imagenes/denominacion-de-origen/01781096679635.jpg" />
+	<programme channel="Xarxa_Penedes_TV.TV" start="20261130233000 +0000" stop="20261201000000 +0000">
+		<title>Zona Esportiva</title>
+		<icon src="https://d1ct4xqmptmdqh.cloudfront.net/MINIATURA_Zona Esportiva_1769714971212" />
 		<category>SPORTS</category>
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128040500 +0000" stop="20261128050500 +0000">
-		<title>Salón De Té La Moderna</title>
-		<desc>Melodrama ambientado en el Madrid de 1930, cuenta las historias de un grupo de mujeres trabajadoras de uno de los salones de té más distinguidos de la capital.</desc>
-		<icon src="https://img.rtve.es/imagenes/salon-de-te-la-moderna/01726834028040.jpg" />
-		<category>SERIES</category>
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128050500 +0000" stop="20261128060500 +0000">
-		<title>Seis Hermanas</title>
-		<desc>Seis Hermanas (Serie Diaria). Las hermanas Silva son el alma de las principales fiestas de la alta sociedad de 1913, hasta que un terrible acontecimiento cambia sus vidas.</desc>
-		<icon src="https://img.rtve.es/imagenes/seis-hermanas/1596532095023.jpg" />
-		<category>SERIES</category>
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128060500 +0000" stop="20261128061500 +0000">
-		<title>Flash Moda Monograficos</title>
-		<desc>La Visión De La Belleza Y Moda  X Carolina Herrera. Reportajes en la que conoceremos a los nombres más importantes de la moda, tanto nacional como internacional.</desc>
-		<icon src="https://img.rtve.es/imagenes/flash-moda-monograficos/1627039242122.jpg" />
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128061500 +0000" stop="20261128065500 +0000">
-		<title>Flash Moda Monograficos</title>
-		<desc>+De 40 Años De Estilo Verino. Reportajes en la que conoceremos a los nombres más importantes de la moda, tanto nacional como internacional.</desc>
-		<icon src="https://img.rtve.es/imagenes/flash-moda-monograficos/1627039242122.jpg" />
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128065500 +0000" stop="20261128083000 +0000">
-		<title>Documental</title>
-		<desc>Voladura 76. Voladura 76 es un thriller político documental que pone al descubierto la operación secreta que llevaron a cabo los espías de Suárez para dinamitar el régimen franquista desde su interior y de forma controlada.</desc>
-		<icon src="https://img.rtve.es/imagenes/voladura-76/01762519182704.jpg" />
-		<category>DOCUMENTARY</category>
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128083000 +0000" stop="20261128090000 +0000">
-		<title>Zoom Tendencias</title>
-		<desc>'Zoom Tendencias' nace con las ganas de dar a conocer los nuevos estilos de vida.</desc>
-		<icon src="https://img.rtve.es/imagenes/zoom-tendencias/01758793079787.jpg" />
-		<category>ENTERTAINMENT</category>
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128090000 +0000" stop="20261128095500 +0000">
-		<title>Acacias, 38</title>
-		<desc>Serie coral, ambientada en 1899, con los sucesos de un edificio de la burguesía de finales del siglo XIX en un barrio lleno de situaciones variopintas.</desc>
-		<icon src="https://img.rtve.es/imagenes/acacias-38/1596531925334.jpg" />
-		<category>SERIES</category>
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128095500 +0000" stop="20261128105500 +0000">
-		<title>La Promesa</title>
-		<desc>Una mujer, una venganza y una gran historia de amor son los ingredientes de 'La Promesa'.</desc>
-		<icon src="https://img.rtve.es/imagenes/la-promesa/01768553868995.jpg" />
-		<category>SERIES</category>
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128105500 +0000" stop="20261128113000 +0000">
-		<title>Viaje Al Centro De La Tele</title>
-		<desc>Especial Miguel Bosé (Parte 1 ). Una nueva incursión en el Archivo de RTVE a través de la mirada desenfadada del programa dirigido por Pedro Santos, comentado por Santiago Segura y con grafismos de Forges.</desc>
-		<icon src="https://img.rtve.es/imagenes/viaje-al-centro-de-la-tele/1626083132351.jpg" />
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128113000 +0000" stop="20261128122000 +0000">
-		<title>Victimas Del Misterio</title>
-		<desc>Victimas Del Misterio (El Beso Del Sueño). Programa que trata sobre algunos crímenes ocurridos en España durante los últimos 20 años relacionados con el mundo del misterio esotérico. Las entregas contarán con testimonios y con la visión de especialistas para completar unos relatos que girarán en torno al vudú, tarot, sectas o juegos de rol.</desc>
-		<icon src="https://img.rtve.es/imagenes/victimas-del-misterio/1578996942410.jpg" />
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128122000 +0000" stop="20261128131500 +0000">
-		<title>Me Meto En Un Jardin</title>
-		<desc>David Uclés. Mercedes Milá regresa a RTVE con su nuevo programa Me meto en un jardín, una serie de 10 episodios donde la popular periodista se mete en jardines, literal y metafóricamente, y habla sin filtros con sus invitados.</desc>
-		<icon src="https://img.rtve.es/imagenes/me-meto-en-un-jardin/01778668517508.jpg" />
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128131500 +0000" stop="20261128140500 +0000">
-		<title>Denominación De Origen</title>
-		<desc>'Denominación  de  Origen' es  el  retrato  más  íntimo,  humano  y  exclusivo  que  se  ha  realizado sobre  una  selección  española  de  fútbol.</desc>
-		<icon src="https://img.rtve.es/imagenes/denominacion-de-origen/01781096679635.jpg" />
-		<category>SPORTS</category>
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128140500 +0000" stop="20261128150500 +0000">
-		<title>El Comodin De La 1</title>
-		<desc>Concurso familiar que pone a prueba los conocimientos en cultura general de los concursantes, que pueden llegar a ganar hasta 30.000 euros.</desc>
-		<icon src="https://img.rtve.es/imagenes/el-comodin-de-la-1/1664462042898.jpg" />
-		<category>CULTURE</category>
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128150500 +0000" stop="20261128160000 +0000">
-		<title>Salón De Té La Moderna</title>
-		<desc>Melodrama ambientado en el Madrid de 1930, cuenta las historias de un grupo de mujeres trabajadoras de uno de los salones de té más distinguidos de la capital.</desc>
-		<icon src="https://img.rtve.es/imagenes/salon-de-te-la-moderna/01726834028040.jpg" />
-		<category>SERIES</category>
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128160000 +0000" stop="20261128165500 +0000">
-		<title>Salón De Té La Moderna</title>
-		<desc>Melodrama ambientado en el Madrid de 1930, cuenta las historias de un grupo de mujeres trabajadoras de uno de los salones de té más distinguidos de la capital.</desc>
-		<icon src="https://img.rtve.es/imagenes/salon-de-te-la-moderna/01726834028040.jpg" />
-		<category>SERIES</category>
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128165500 +0000" stop="20261128174500 +0000">
-		<title>Salón De Té La Moderna</title>
-		<desc>Melodrama ambientado en el Madrid de 1930, cuenta las historias de un grupo de mujeres trabajadoras de uno de los salones de té más distinguidos de la capital.</desc>
-		<icon src="https://img.rtve.es/imagenes/salon-de-te-la-moderna/01726834028040.jpg" />
-		<category>SERIES</category>
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128174500 +0000" stop="20261128183500 +0000">
-		<title>Acacias, 38</title>
-		<desc>Serie coral, ambientada en 1899, con los sucesos de un edificio de la burguesía de finales del siglo XIX en un barrio lleno de situaciones variopintas.</desc>
-		<icon src="https://img.rtve.es/imagenes/acacias-38/1596531925334.jpg" />
-		<category>SERIES</category>
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128183500 +0000" stop="20261128193000 +0000">
-		<title>Acacias, 38</title>
-		<desc>Serie coral, ambientada en 1899, con los sucesos de un edificio de la burguesía de finales del siglo XIX en un barrio lleno de situaciones variopintas.</desc>
-		<icon src="https://img.rtve.es/imagenes/acacias-38/1596531925334.jpg" />
-		<category>SERIES</category>
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128193000 +0000" stop="20261128202000 +0000">
-		<title>Las Rutas De...</title>
-		<desc>Las Rutas Capone / Ronda. Gonzalo D'Ambrosio recorre España descubriendo los placeres de nuestra gastronomía.</desc>
-		<icon src="https://img.rtve.es/imagenes/las-rutas-de/1672844244521.jpg" />
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128202000 +0000" stop="20261128205000 +0000">
-		<title>Castillos De Leyenda</title>
-		<desc>Tesoros. Las fortalezas europeas llevan siglos como testigos mudos de la historia del continente. Grandes hechos tuvieron los castillos como escenarios.</desc>
-		<icon src="https://img.rtve.es/imagenes/castillos-de-leyenda/1641287914067.jpg" />
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128205000 +0000" stop="20261128212000 +0000">
-		<title>Beatus Ille</title>
-		<desc>Leza. Beatus Ille explora la vida de un pueblo, de menos de mil habitantes en cada capítulo, a través de varias personas mostrando su día a día.</desc>
-		<icon src="https://img.rtve.es/imagenes/beatus-ille/01727688624269.jpg" />
-		<category>CULTURE</category>
-	</programme>
-	<programme channel="TVE_STAR.TV" start="20261128212000 +0000" stop="20261128231000 +0000">
-		<title>Cine</title>
-		<desc>Tierra Firme</desc>
-		<category>FILM</category>
 	</programme>
 	<programme channel="TVE_STAR.TV" start="20261128231000 +0000" stop="20261128235500 +0000">
 		<title>La Promesa</title>
@@ -3387,5 +2436,147 @@
 		<title>Cine</title>
 		<desc>La Llamada</desc>
 		<category>FILM</category>
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261129231000 +0000" stop="20261129233500 +0000">
+		<title>La Promesa</title>
+		<desc>Parte 2. Una mujer, una venganza y una gran historia de amor son los ingredientes de 'La Promesa'.</desc>
+		<icon src="https://img.rtve.es/imagenes/la-promesa/01768553868995.jpg" />
+		<category>SERIES</category>
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261129233500 +0000" stop="20261130002500 +0000">
+		<title>La Promesa</title>
+		<desc>Una mujer, una venganza y una gran historia de amor son los ingredientes de 'La Promesa'.</desc>
+		<icon src="https://img.rtve.es/imagenes/la-promesa/01768553868995.jpg" />
+		<category>SERIES</category>
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130002500 +0000" stop="20261130014000 +0000">
+		<title>La Promesa</title>
+		<desc>Una mujer, una venganza y una gran historia de amor son los ingredientes de 'La Promesa'.</desc>
+		<icon src="https://img.rtve.es/imagenes/la-promesa/01768553868995.jpg" />
+		<category>SERIES</category>
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130014000 +0000" stop="20261130024500 +0000">
+		<title>El Comodin De La 1</title>
+		<desc>Concurso familiar que pone a prueba los conocimientos en cultura general de los concursantes, que pueden llegar a ganar hasta 30.000 euros.</desc>
+		<icon src="https://img.rtve.es/imagenes/el-comodin-de-la-1/1664462042898.jpg" />
+		<category>CULTURE</category>
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130024500 +0000" stop="20261130043000 +0000">
+		<title>Cine</title>
+		<desc>Tierra Firme</desc>
+		<category>FILM</category>
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130043000 +0000" stop="20261130055000 +0000">
+		<title>Victor Ros</title>
+		<desc>Victor Ros 2ª Temporada</desc>
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130055000 +0000" stop="20261130071000 +0000">
+		<title>Operacion Africa</title>
+		<desc>Wanake. Mujer. Durante diez días, el doctor Pedro Cavadas, uno de los cirujanos reconstructivos más reconocidos del mundo, viaja como cada año al corazón de Tanzania. Esta vez para enfrentarse a uno de los mayores retos de su carrera: operar a más de cien pacientes en un hospital de campaña con apenas recursos y mínimas condiciones.</desc>
+		<icon src="https://img.rtve.es/imagenes/operacion-africa/01778058195338.jpg" />
+		<category>CULTURE</category>
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130071000 +0000" stop="20261130073500 +0000">
+		<title>Flash Moda Monograficos</title>
+		<desc>La Visión De La Belleza Y Moda  X Carolina Herrera. Reportajes en la que conoceremos a los nombres más importantes de la moda, tanto nacional como internacional.</desc>
+		<icon src="https://img.rtve.es/imagenes/flash-moda-monograficos/1627039242122.jpg" />
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130073500 +0000" stop="20261130080000 +0000">
+		<title>Flash Moda Monograficos</title>
+		<desc>+De 40 Años De Estilo Verino. Reportajes en la que conoceremos a los nombres más importantes de la moda, tanto nacional como internacional.</desc>
+		<icon src="https://img.rtve.es/imagenes/flash-moda-monograficos/1627039242122.jpg" />
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130080000 +0000" stop="20261130083000 +0000">
+		<title>Beatus Ille</title>
+		<desc>Leza. Beatus Ille explora la vida de un pueblo, de menos de mil habitantes en cada capítulo, a través de varias personas mostrando su día a día.</desc>
+		<icon src="https://img.rtve.es/imagenes/beatus-ille/01727688624269.jpg" />
+		<category>CULTURE</category>
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130083000 +0000" stop="20261130090000 +0000">
+		<title>Seguridad Vital</title>
+		<desc>‘Seguridad Vital 5.0’, es un programa de servicio público centrado en los valores de la seguridad vial y la movilidad sostenible donde la tecnología y la digitalización serán su eje central.</desc>
+		<icon src="https://img.rtve.es/imagenes/seguridad-vital-50/01712652476218.jpg" />
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130090000 +0000" stop="20261130100000 +0000">
+		<title>Las Rutas De...</title>
+		<desc>Rutas De Verónica.Cádiz. Gonzalo D'Ambrosio recorre España descubriendo los placeres de nuestra gastronomía.</desc>
+		<icon src="https://img.rtve.es/imagenes/las-rutas-de/1672844244521.jpg" />
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130100000 +0000" stop="20261130110500 +0000">
+		<title>Desaparecida</title>
+		<desc>Capitulo 11. Patricia Marcos, una joven que una noche desaparece sin dejar rastro. La producción se centra en el drama y la desesperada búsqueda de la familia por encontrarla.</desc>
+		<icon src="https://img.rtve.es/imagenes/desaparecida/1596788942370.jpg" />
+		<category>SERIES</category>
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130110500 +0000" stop="20261130121500 +0000">
+		<title>Los Misterios De Laura</title>
+		<desc>(30)El Misterio De Las Caras De La Verdad. Laura Lebrel del Bosque es una inspectora de policía entrañable, inocente, inteligente y con métodos muy originales.</desc>
+		<icon src="https://img.rtve.es/imagenes/los-misterios-de-laura/1596530575163.jpg" />
+		<category>SERIES</category>
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130121500 +0000" stop="20261130132500 +0000">
+		<title>Estoy Vivo</title>
+		<desc>Vargas es un inspector de policía que muere persiguiendo a un psicópata. El "más allá" le da otra oportunidad, y regresa a la vida en el cuerpo de Manuel Márquez.</desc>
+		<icon src="https://img.rtve.es/imagenes/estoy-vivo/1615275290125.jpg" />
+		<category>SERIES</category>
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130132500 +0000" stop="20261130143000 +0000">
+		<title>Seis Hermanas</title>
+		<desc>Seis Hermanas (Serie Diaria). Las hermanas Silva son el alma de las principales fiestas de la alta sociedad de 1913, hasta que un terrible acontecimiento cambia sus vidas.</desc>
+		<icon src="https://img.rtve.es/imagenes/seis-hermanas/1596532095023.jpg" />
+		<category>SERIES</category>
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130143000 +0000" stop="20261130152500 +0000">
+		<title>Acacias, 38</title>
+		<desc>Serie coral, ambientada en 1899, con los sucesos de un edificio de la burguesía de finales del siglo XIX en un barrio lleno de situaciones variopintas.</desc>
+		<icon src="https://img.rtve.es/imagenes/acacias-38/1596531925334.jpg" />
+		<category>SERIES</category>
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130152500 +0000" stop="20261130162000 +0000">
+		<title>Me Meto En Un Jardin</title>
+		<desc>David Uclés. Mercedes Milá regresa a RTVE con su nuevo programa Me meto en un jardín, una serie de 10 episodios donde la popular periodista se mete en jardines, literal y metafóricamente, y habla sin filtros con sus invitados.</desc>
+		<icon src="https://img.rtve.es/imagenes/me-meto-en-un-jardin/01778668517508.jpg" />
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130162000 +0000" stop="20261130172000 +0000">
+		<title>Salón De Té La Moderna</title>
+		<desc>Melodrama ambientado en el Madrid de 1930, cuenta las historias de un grupo de mujeres trabajadoras de uno de los salones de té más distinguidos de la capital.</desc>
+		<icon src="https://img.rtve.es/imagenes/salon-de-te-la-moderna/01726834028040.jpg" />
+		<category>SERIES</category>
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130172000 +0000" stop="20261130181000 +0000">
+		<title>La Promesa</title>
+		<desc>Una mujer, una venganza y una gran historia de amor son los ingredientes de 'La Promesa'.</desc>
+		<icon src="https://img.rtve.es/imagenes/la-promesa/01768553868995.jpg" />
+		<category>SERIES</category>
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130181000 +0000" stop="20261130191500 +0000">
+		<title>La Promesa</title>
+		<desc>Una mujer, una venganza y una gran historia de amor son los ingredientes de 'La Promesa'.</desc>
+		<icon src="https://img.rtve.es/imagenes/la-promesa/01768553868995.jpg" />
+		<category>SERIES</category>
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130191500 +0000" stop="20261130201000 +0000">
+		<title>Bocas De Arena</title>
+		<desc>(Des)Aparecer. Una leyenda marinera dice que a quien cuente los secretos de la mar en tierra se le llenará la boca de arena, porque las palabras llevadas a tierra siempre dejan huella...</desc>
+		<icon src="https://img.rtve.es/imagenes/bocas-de-arena-hondar-ahoak/01759139005529.jpg" />
+		<category>SERIES</category>
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130201000 +0000" stop="20261130213000 +0000">
+		<title>Operacion Africa</title>
+		<desc>Wanake. Mujer. Durante diez días, el doctor Pedro Cavadas, uno de los cirujanos reconstructivos más reconocidos del mundo, viaja como cada año al corazón de Tanzania. Esta vez para enfrentarse a uno de los mayores retos de su carrera: operar a más de cien pacientes en un hospital de campaña con apenas recursos y mínimas condiciones.</desc>
+		<icon src="https://img.rtve.es/imagenes/operacion-africa/01778058195338.jpg" />
+		<category>CULTURE</category>
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130213000 +0000" stop="20261130222500 +0000">
+		<title>Denominación De Origen</title>
+		<desc>'Denominación  de  Origen' es  el  retrato  más  íntimo,  humano  y  exclusivo  que  se  ha  realizado sobre  una  selección  española  de  fútbol.</desc>
+		<icon src="https://img.rtve.es/imagenes/denominacion-de-origen/01781096679635.jpg" />
+		<category>SPORTS</category>
+	</programme>
+	<programme channel="TVE_STAR.TV" start="20261130222500 +0000" stop="20261130232500 +0000">
+		<title>Seis Hermanas</title>
+		<desc>Seis Hermanas (Serie Diaria). Las hermanas Silva son el alma de las principales fiestas de la alta sociedad de 1913, hasta que un terrible acontecimiento cambia sus vidas.</desc>
+		<icon src="https://img.rtve.es/imagenes/seis-hermanas/1596532095023.jpg" />
+		<category>SERIES</category>
 	</programme>
 	</tv>
